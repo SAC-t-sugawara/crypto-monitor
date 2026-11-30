@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30 09:28 JST",
+  "updated_at_iso": "2026-11-30T09:28:00+09:00",
+  "generated_at_unix": 1795998480,
+  "fastest_fee": 6,
+  "half_hour_fee": 5,
+  "hour_fee": 4,
+  "economy_fee": 3,
+  "minimum_fee": 1,
+  "mempool_tx_count": 37296,
+  "mempool_vsize_mb": 14.47,
+  "mempool_total_fee_btc": 0.061,
+  "difficulty_change_est": 4.234,
+  "difficulty_remaining_blocks": 506,
+  "difficulty_retarget_at": "2026-12-07",
+  "block_height": 937916,
+  "source": "coingecko",
+  "btc_usd": 74047.37,
+  "btc_jpy": 11284819.0,
+  "btc_change_24h": 1.02,
+  "eth_usd": 2480.59,
+  "sol_usd": 146.61,
+  "usdjpy": 152.4,
+  "bullish_btc_impact": -142.9,
+  "sentiment_score": 29,
+  "whales": [
+    {
+      "name": "Bitfinex Cold",
+      "role": "exchange",
+      "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+      "note": "ビットフィネックスのコールドウォレットとして知られるアドレス",
+      "balance_btc": 166272.9,
+      "diff_btc": -85.93,
+      "signal": "bullish",
+      "tx_count": 417,
+      "stale": false
+    },
+    {
+      "name": "Binance Cold",
+      "role": "exchange",
+      "address": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
+      "note": "バイナンスのコールドウォレットとして知られるアドレス",
+      "balance_btc": 95296.39,
+      "diff_btc": 92.07,
+      "signal": "bearish",
+      "tx_count": 1209,
+      "stale": false
+    },
+    {
+      "name": "Binance Cold 2",
+      "role": "exchange",
+      "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
+      "note": "バイナンス系のコールドウォレット",
+      "balance_btc": 41377.09,
+      "diff_btc": 29.09,
+      "signal": "bearish",
+      "tx_count": 871,
+      "stale": false
+    },
+    {
+      "name": "1Feex（休眠クジラ）",
+      "role": "holder",
+      "address": "1FeexV6bAHb8ybZjqQMjJrcCrHGW9sb6uF",
+      "note": "約8万BTCを長期保有する休眠アドレス",
+      "balance_btc": 78677.12,
+      "diff_btc": -65.2,
+      "signal": "bearish",
+      "tx_count": 13,
+      "stale": false
+    },
+    {
+      "name": "1LdRcd（古参大口）",
+      "role": "holder",
+      "address": "1LdRcdxfbSnmCYYNdeYpUnztiYzVfBEQeC",
+      "note": "古参の大口保有アドレス",
+      "balance_btc": 25499.25,
+      "diff_btc": -42.47,
+      "signal": "bearish",
+      "tx_count": 42,
+      "stale": false
+    }
+  ],
+  "analysis": {
+    "verdict_label": "警戒シグナル（売り圧力上昇）",
+    "verdict_tone": "bearish",
+    "sentiment_score": 29,
+    "score_components": {
+      "whale_impact_points": -16.85,
+      "price_momentum_points": -3.87
+    },
+    "bullish_btc_impact": -142.9,
+    "exchange_netflow_btc": 35.23,
+    "holder_netflow_btc": -107.67,
+    "total_moved_btc": 314.76,
+    "bullish_votes": 1,
+    "bearish_votes": 4,
+    "price_momentum_7d": -3.35,
+    "avg_fee_7d": 11.1,
+    "headline": "取引所流入などで実質 143 BTC 分の売り圧力を検知。短期的な下押しに注意してください。",
+    "action_tip": "送金チャンス：手数料が 6 sat/vB と割安です。ウォレット移動に最適。",
+    "action_tip_tone": "good",
+    "score_prev": 11,
+    "score_delta": 18,
+    "details": [
+      "監視クジラ全体の総移動ボリューム: 314.8 BTC",
+      "取引所ネットフロー: +35.2 BTC（プラス＝流入＝売り圧力）",
+      "次回難易度調整の予想変動率: +4.23%"
+    ]
+  },
+  "news": [
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin Holds Above $95K as Exchange Balances Fall to 5-Year Low",
+      "url": "https://example.com/news/1",
+      "published": null
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Dormant Whale Moves 2,000 BTC After Six Years of Silence",
+      "url": "https://example.com/news/2",
+      "published": null
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Network Fees Slip Below 10 sat/vB as Ordinals Activity Cools",
+      "url": "https://example.com/news/3",
+      "published": null
+    },
+    {
+      "source": "Decrypt",
+      "title": "Spot Bitcoin ETFs Log Third Straight Week of Net Inflows",
+      "url": "https://example.com/news/4",
+      "published": null
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Miners FaceMargin Squeeze Ahead of Next Difficulty Adjustment",
+      "url": "https://example.com/news/5",
+      "published": null
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Analysts Watch $98K Resistance as Funding Rates Stay Neutral",
+      "url": "https://example.com/news/6",
+      "published": null
+    }
+  ]
+}
