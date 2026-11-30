@@ -1,149 +1,178 @@
 {
   "date": "2026-11-30",
-  "updated_at": "2026-11-30 09:28 JST",
-  "updated_at_iso": "2026-11-30T09:28:00+09:00",
-  "generated_at_unix": 1795998480,
-  "fastest_fee": 6,
-  "half_hour_fee": 5,
-  "hour_fee": 4,
-  "economy_fee": 3,
+  "updated_at": "2026-11-30 12:58 JST",
+  "updated_at_iso": "2026-11-30T12:58:41+09:00",
+  "generated_at_unix": 1796011121,
+  "fastest_fee": 2,
+  "half_hour_fee": 1,
+  "hour_fee": 1,
+  "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 37296,
-  "mempool_vsize_mb": 14.47,
-  "mempool_total_fee_btc": 0.061,
-  "difficulty_change_est": 4.234,
-  "difficulty_remaining_blocks": 506,
-  "difficulty_retarget_at": "2026-12-07",
-  "block_height": 937916,
+  "mempool_tx_count": 67454,
+  "mempool_vsize_mb": 31.4,
+  "mempool_total_fee_btc": 0.05,
+  "difficulty_change_est": -10.72,
+  "difficulty_remaining_blocks": 1627,
+  "difficulty_retarget_at": "2026-12-13",
+  "block_height": 978149,
   "source": "coingecko",
-  "btc_usd": 74047.37,
-  "btc_jpy": 11284819.0,
-  "btc_change_24h": 1.02,
-  "eth_usd": 2480.59,
-  "sol_usd": 146.61,
-  "usdjpy": 152.4,
-  "bullish_btc_impact": -142.9,
-  "sentiment_score": 29,
+  "btc_usd": 60434.0,
+  "btc_jpy": 9640558.0,
+  "btc_change_24h": 1.99,
+  "eth_usd": 1675.09,
+  "sol_usd": 71.98,
+  "usdjpy": 159.52,
+  "bullish_btc_impact": -238021.63,
+  "sentiment_score": 5,
   "whales": [
     {
       "name": "Bitfinex Cold",
       "role": "exchange",
       "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
       "note": "ビットフィネックスのコールドウォレットとして知られるアドレス",
-      "balance_btc": 166272.9,
-      "diff_btc": -85.93,
-      "signal": "bullish",
-      "tx_count": 417,
-      "stale": false
+      "balance_btc": 248597.5931,
+      "stale": false,
+      "tx_count": 5599,
+      "last_seen": null,
+      "diff_btc": 82238.7631,
+      "signal": "bearish"
     },
     {
       "name": "Binance Cold",
       "role": "exchange",
       "address": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
       "note": "バイナンスのコールドウォレットとして知られるアドレス",
-      "balance_btc": 95296.39,
-      "diff_btc": 92.07,
-      "signal": "bearish",
-      "tx_count": 1209,
-      "stale": false
+      "balance_btc": 157010.0834,
+      "stale": false,
+      "tx_count": 357,
+      "last_seen": null,
+      "diff_btc": 61805.7634,
+      "signal": "bearish"
     },
     {
       "name": "Binance Cold 2",
       "role": "exchange",
       "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
       "note": "バイナンス系のコールドウォレット",
-      "balance_btc": 41377.09,
-      "diff_btc": 29.09,
-      "signal": "bearish",
-      "tx_count": 871,
-      "stale": false
+      "balance_btc": 164878.3964,
+      "stale": false,
+      "tx_count": 704,
+      "last_seen": null,
+      "diff_btc": 123530.3964,
+      "signal": "bearish"
     },
     {
       "name": "1Feex（休眠クジラ）",
       "role": "holder",
       "address": "1FeexV6bAHb8ybZjqQMjJrcCrHGW9sb6uF",
       "note": "約8万BTCを長期保有する休眠アドレス",
-      "balance_btc": 78677.12,
-      "diff_btc": -65.2,
-      "signal": "bearish",
-      "tx_count": 13,
-      "stale": false
+      "balance_btc": 79957.2687,
+      "stale": false,
+      "tx_count": 699,
+      "last_seen": null,
+      "diff_btc": 1214.9487,
+      "signal": "bullish"
     },
     {
       "name": "1LdRcd（古参大口）",
       "role": "holder",
       "address": "1LdRcdxfbSnmCYYNdeYpUnztiYzVfBEQeC",
       "note": "古参の大口保有アドレス",
-      "balance_btc": 25499.25,
-      "diff_btc": -42.47,
-      "signal": "bearish",
-      "tx_count": 42,
-      "stale": false
+      "balance_btc": 53880.0667,
+      "stale": false,
+      "tx_count": 269,
+      "last_seen": null,
+      "diff_btc": 28338.3467,
+      "signal": "bullish"
     }
   ],
   "analysis": {
     "verdict_label": "警戒シグナル（売り圧力上昇）",
     "verdict_tone": "bearish",
-    "sentiment_score": 29,
+    "sentiment_score": 5,
     "score_components": {
-      "whale_impact_points": -16.85,
-      "price_momentum_points": -3.87
+      "whale_impact_points": -38.0,
+      "price_momentum_points": -11.65
     },
-    "bullish_btc_impact": -142.9,
-    "exchange_netflow_btc": 35.23,
-    "holder_netflow_btc": -107.67,
-    "total_moved_btc": 314.76,
-    "bullish_votes": 1,
-    "bearish_votes": 4,
-    "price_momentum_7d": -3.35,
-    "avg_fee_7d": 11.1,
-    "headline": "取引所流入などで実質 143 BTC 分の売り圧力を検知。短期的な下押しに注意してください。",
-    "action_tip": "送金チャンス：手数料が 6 sat/vB と割安です。ウォレット移動に最適。",
+    "bullish_btc_impact": -238021.63,
+    "exchange_netflow_btc": 267574.92,
+    "holder_netflow_btc": 29553.3,
+    "total_moved_btc": 297128.22,
+    "bullish_votes": 2,
+    "bearish_votes": 3,
+    "price_momentum_7d": -21.12,
+    "avg_fee_7d": 11.9,
+    "headline": "取引所流入などで実質 238,022 BTC 分の売り圧力を検知。短期的な下押しに注意してください。",
+    "action_tip": "送金チャンス：手数料が 2 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
-    "score_prev": 11,
-    "score_delta": 18,
     "details": [
-      "監視クジラ全体の総移動ボリューム: 314.8 BTC",
-      "取引所ネットフロー: +35.2 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: +4.23%"
-    ]
+      "監視クジラ全体の総移動ボリューム: 297,128.2 BTC",
+      "取引所ネットフロー: +267,574.9 BTC（プラス＝流入＝売り圧力）",
+      "次回難易度調整の予想変動率: -10.72%"
+    ],
+    "score_prev": 11,
+    "score_delta": -6
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "Bitcoin Holds Above $95K as Exchange Balances Fall to 5-Year Low",
-      "url": "https://example.com/news/1",
-      "published": null
+      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+      "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+      "published": "Sun, 29 Nov 2026 22:37:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Dormant Whale Moves 2,000 BTC After Six Years of Silence",
-      "url": "https://example.com/news/2",
-      "published": null
+      "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
+      "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 30 Nov 2026 03:00:46 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Network Fees Slip Below 10 sat/vB as Ordinals Activity Cools",
-      "url": "https://example.com/news/3",
-      "published": null
+      "title": "Inside Bhutan’s Bitcoin Strategy w/ 3iQ’s Tommaso Mancuso",
+      "url": "https://bitcoinmagazine.com/videos/inside-bhutans-bitcoin-strategy-w-3iqs-tommaso-mancuso",
+      "published": "Sat, 28 Nov 2026 15:00:12 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Spot Bitcoin ETFs Log Third Straight Week of Net Inflows",
-      "url": "https://example.com/news/4",
-      "published": null
+      "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+      "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+      "published": "Sun, 29 Nov 2026 17:01:02 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Miners FaceMargin Squeeze Ahead of Next Difficulty Adjustment",
-      "url": "https://example.com/news/5",
-      "published": null
+      "title": "Prediction market court moves will take some time: State of Crypto",
+      "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+      "published": "Sun, 29 Nov 2026 22:22:44 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Analysts Watch $98K Resistance as Funding Rates Stay Neutral",
-      "url": "https://example.com/news/6",
-      "published": null
+      "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+      "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 29 Nov 2026 23:10:47 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack",
+      "url": "https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack",
+      "published": "Fri, 27 Nov 2026 18:00:00 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
+      "url": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+      "published": "Sun, 29 Nov 2026 16:01:02 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "published": "Sun, 29 Nov 2026 18:27:05 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 29 Nov 2026 13:22:00 +0000"
     }
   ]
 }
