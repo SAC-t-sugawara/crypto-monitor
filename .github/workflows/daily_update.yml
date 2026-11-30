@@ -1,0 +1,51 @@
+name: Daily Crypto Network Monitor
+
+on:
+  schedule:
+    # 毎日 UTC 0:00（日本時間 9:00）に実行
+    # 注意: GitHub Actions の cron は混雑時に数分〜数十分遅延することがあります
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-crypto-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: リポジトリのチェックアウト
+        uses: actions/checkout@v4
+
+      - name: Python環境のセットアップ
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 依存ライブラリのインストール
+        run: pip install requests
+
+      - name: ネットワークデータの取得・分析
+        run: python scripts/collect_and_analyze.py
+
+      - name: 取得結果の検証（JSONとして読めるか）
+        run: |
+          python -c "import json; d=json.load(open('docs/data/latest.json',encoding='utf-8')); print('ok', d.get('date'), d.get('sentiment_score'))"
+
+      - name: 分析結果をリポジトリに保存
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          if git diff --staged --quiet; then
+            echo "変更なし: コミットをスキップします"
+          else
+            git commit -m "chore(data): update daily network metrics [skip ci]"
+            git pull --rebase --autostash origin ${GITHUB_REF_NAME} || true
+            git push
+          fi
