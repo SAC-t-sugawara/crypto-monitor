@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-03",
-  "updated_at": "2026-12-03 05:22 JST",
-  "updated_at_iso": "2026-12-03T05:22:18+09:00",
-  "generated_at_unix": 1796242938,
-  "fastest_fee": 2,
-  "half_hour_fee": 1,
-  "hour_fee": 1,
-  "economy_fee": 1,
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04 08:58 JST",
+  "updated_at_iso": "2026-12-04T08:58:20+09:00",
+  "generated_at_unix": 1796342300,
+  "fastest_fee": 5,
+  "half_hour_fee": 5,
+  "hour_fee": 4,
+  "economy_fee": 2,
   "minimum_fee": 1,
-  "mempool_tx_count": 54511,
-  "mempool_vsize_mb": 28.85,
-  "mempool_total_fee_btc": 0.046,
-  "difficulty_change_est": -6.23,
-  "difficulty_remaining_blocks": 1257,
+  "mempool_tx_count": 80914,
+  "mempool_vsize_mb": 35.69,
+  "mempool_total_fee_btc": 0.161,
+  "difficulty_change_est": -6.055,
+  "difficulty_remaining_blocks": 1100,
   "difficulty_retarget_at": "2026-12-12",
-  "block_height": 978519,
+  "block_height": 978676,
   "source": "coingecko",
-  "btc_usd": 59679.0,
-  "btc_jpy": 9597026.0,
-  "btc_change_24h": -1.35,
-  "eth_usd": 1674.61,
-  "sol_usd": 72.58,
-  "usdjpy": 160.81,
-  "bullish_btc_impact": -3558.3,
-  "sentiment_score": 5,
+  "btc_usd": 53064.0,
+  "btc_jpy": 8539156.0,
+  "btc_change_24h": -9.85,
+  "eth_usd": 1616.44,
+  "sol_usd": 68.88,
+  "usdjpy": 160.92,
+  "bullish_btc_impact": 1226.37,
+  "sentiment_score": 76,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -54,12 +54,12 @@
       "role": "exchange",
       "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
       "note": "バイナンス系のコールドウォレット",
-      "balance_btc": 172122.0594,
+      "balance_btc": 170895.6924,
       "stale": false,
-      "tx_count": 708,
+      "tx_count": 717,
       "last_seen": null,
-      "diff_btc": 3558.295,
-      "signal": "bearish"
+      "diff_btc": -1226.367,
+      "signal": "bullish"
     },
     {
       "name": "1Feex（休眠クジラ）",
@@ -87,92 +87,92 @@
     }
   ],
   "analysis": {
-    "verdict_label": "警戒シグナル（売り圧力上昇）",
-    "verdict_tone": "bearish",
-    "sentiment_score": 5,
+    "verdict_label": "強気シグナル（買い蓄積優勢）",
+    "verdict_tone": "bullish",
+    "sentiment_score": 76,
     "score_components": {
-      "whale_impact_points": -38.0,
-      "price_momentum_points": -11.49
+      "whale_impact_points": 37.98,
+      "price_momentum_points": -11.93
     },
-    "bullish_btc_impact": -3558.3,
-    "exchange_netflow_btc": 3558.3,
+    "bullish_btc_impact": 1226.37,
+    "exchange_netflow_btc": -1226.37,
     "holder_netflow_btc": 0.0,
-    "total_moved_btc": 3558.3,
-    "bullish_votes": 0,
-    "bearish_votes": 1,
-    "price_momentum_7d": -19.1,
-    "avg_fee_7d": 7.9,
-    "headline": "取引所流入などで実質 3,558 BTC 分の売り圧力を検知。短期的な下押しに注意してください。",
-    "action_tip": "送金チャンス：手数料が 2 sat/vB と割安です。ウォレット移動に最適。",
+    "total_moved_btc": 1226.37,
+    "bullish_votes": 1,
+    "bearish_votes": 0,
+    "price_momentum_7d": -29.2,
+    "avg_fee_7d": 6.1,
+    "headline": "クジラが市場から実質 1,226 BTC 分を吸収中。売り圧力は低下しています。",
+    "action_tip": "送金チャンス：手数料が 5 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
-      "監視クジラ全体の総移動ボリューム: 3,558.3 BTC",
-      "取引所ネットフロー: +3,558.3 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: -6.23%"
+      "監視クジラ全体の総移動ボリューム: 1,226.4 BTC",
+      "取引所ネットフロー: -1,226.4 BTC（プラス＝流入＝売り圧力）",
+      "次回難易度調整の予想変動率: -6.05%"
     ],
     "score_prev": 5,
-    "score_delta": 0
+    "score_delta": 71
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
-      "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
-      "published": "Wed, 02 Dec 2026 19:48:01 +0000"
+      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+      "published": "Thu, 03 Dec 2026 21:42:27 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
-      "url": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 19:54:42 +0000"
+      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+      "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 22:27:13 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "BitGo’s Ben Choy: Gulf Money “Very Serious” About Leading Bitcoin & Digital Assets",
-      "url": "https://bitcoinmagazine.com/videos/bitgos-ben-choy-gulf-money-very-serious-about-leading-bitcoin-digital-assets",
-      "published": "Wed, 02 Dec 2026 20:05:45 +0000"
+      "title": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash",
+      "url": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future",
+      "published": "Thu, 03 Dec 2026 23:10:11 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
-      "url": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
-      "published": "Wed, 02 Dec 2026 19:18:03 +0000"
+      "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
+      "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
+      "published": "Thu, 03 Dec 2026 22:06:03 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
-      "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
-      "published": "Wed, 02 Dec 2026 19:41:58 +0000"
+      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+      "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+      "published": "Thu, 03 Dec 2026 18:27:37 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "South Korean parliament passes bill delaying crypto tax until 2029",
-      "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 19:13:27 +0000"
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 22:21:25 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "White House and NSA Say AI Isn’t an Immediate Threat to Cryptography",
-      "url": "https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat",
-      "published": "Wed, 02 Dec 2026 17:33:54 +0000"
+      "title": "Eric Yakes: Understanding Bitcoin’s Quantum Risk in the Age of AI",
+      "url": "https://bitcoinmagazine.com/videos/eric-yakes-understanding-bitcoins-quantum-risk-in-the-age-of-ai",
+      "published": "Thu, 03 Dec 2026 21:00:14 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
-      "url": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
-      "published": "Wed, 02 Dec 2026 18:36:03 +0000"
+      "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+      "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+      "published": "Thu, 03 Dec 2026 21:16:02 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
-      "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-      "published": "Wed, 02 Dec 2026 16:54:36 +0000"
+      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+      "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+      "published": "Thu, 03 Dec 2026 17:03:38 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Frozen USD1 from Binance hack returned to exchange",
-      "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 17:41:57 +0000"
+      "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
+      "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 22:10:02 +0000"
     }
   ]
 }
