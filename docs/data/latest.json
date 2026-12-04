@@ -1,29 +1,29 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-04 08:58 JST",
-  "updated_at_iso": "2026-12-04T08:58:20+09:00",
-  "generated_at_unix": 1796342300,
-  "fastest_fee": 5,
-  "half_hour_fee": 5,
-  "hour_fee": 4,
-  "economy_fee": 2,
+  "updated_at": "2026-12-04 22:22 JST",
+  "updated_at_iso": "2026-12-04T22:22:19+09:00",
+  "generated_at_unix": 1796390539,
+  "fastest_fee": 4,
+  "half_hour_fee": 1,
+  "hour_fee": 1,
+  "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 80914,
-  "mempool_vsize_mb": 35.69,
-  "mempool_total_fee_btc": 0.161,
-  "difficulty_change_est": -6.055,
-  "difficulty_remaining_blocks": 1100,
+  "mempool_tx_count": 81478,
+  "mempool_vsize_mb": 32.49,
+  "mempool_total_fee_btc": 0.08,
+  "difficulty_change_est": -5.916,
+  "difficulty_remaining_blocks": 1023,
   "difficulty_retarget_at": "2026-12-12",
-  "block_height": 978676,
+  "block_height": 978753,
   "source": "coingecko",
-  "btc_usd": 53064.0,
-  "btc_jpy": 8539156.0,
-  "btc_change_24h": -9.85,
-  "eth_usd": 1616.44,
-  "sol_usd": 68.88,
-  "usdjpy": 160.92,
-  "bullish_btc_impact": 1226.37,
-  "sentiment_score": 76,
+  "btc_usd": 51867.0,
+  "btc_jpy": 8353130.0,
+  "btc_change_24h": -0.05,
+  "eth_usd": 1575.47,
+  "sol_usd": 65.78,
+  "usdjpy": 161.05,
+  "bullish_btc_impact": -3062.1,
+  "sentiment_score": 5,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -54,12 +54,12 @@
       "role": "exchange",
       "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
       "note": "バイナンス系のコールドウォレット",
-      "balance_btc": 170895.6924,
+      "balance_btc": 175184.1594,
       "stale": false,
-      "tx_count": 717,
+      "tx_count": 719,
       "last_seen": null,
-      "diff_btc": -1226.367,
-      "signal": "bullish"
+      "diff_btc": 3062.1,
+      "signal": "bearish"
     },
     {
       "name": "1Feex（休眠クジラ）",
@@ -87,92 +87,92 @@
     }
   ],
   "analysis": {
-    "verdict_label": "強気シグナル（買い蓄積優勢）",
-    "verdict_tone": "bullish",
-    "sentiment_score": 76,
+    "verdict_label": "警戒シグナル（売り圧力上昇）",
+    "verdict_tone": "bearish",
+    "sentiment_score": 5,
     "score_components": {
-      "whale_impact_points": 37.98,
-      "price_momentum_points": -11.93
+      "whale_impact_points": -38.0,
+      "price_momentum_points": -11.95
     },
-    "bullish_btc_impact": 1226.37,
-    "exchange_netflow_btc": -1226.37,
+    "bullish_btc_impact": -3062.1,
+    "exchange_netflow_btc": 3062.1,
     "holder_netflow_btc": 0.0,
-    "total_moved_btc": 1226.37,
-    "bullish_votes": 1,
-    "bearish_votes": 0,
-    "price_momentum_7d": -29.2,
+    "total_moved_btc": 3062.1,
+    "bullish_votes": 0,
+    "bearish_votes": 1,
+    "price_momentum_7d": -30.79,
     "avg_fee_7d": 6.1,
-    "headline": "クジラが市場から実質 1,226 BTC 分を吸収中。売り圧力は低下しています。",
-    "action_tip": "送金チャンス：手数料が 5 sat/vB と割安です。ウォレット移動に最適。",
+    "headline": "取引所流入などで実質 3,062 BTC 分の売り圧力を検知。短期的な下押しに注意してください。",
+    "action_tip": "送金チャンス：手数料が 4 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
-      "監視クジラ全体の総移動ボリューム: 1,226.4 BTC",
-      "取引所ネットフロー: -1,226.4 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: -6.05%"
+      "監視クジラ全体の総移動ボリューム: 3,062.1 BTC",
+      "取引所ネットフロー: +3,062.1 BTC（プラス＝流入＝売り圧力）",
+      "次回難易度調整の予想変動率: -5.92%"
     ],
     "score_prev": 5,
-    "score_delta": 71
+    "score_delta": 0
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-      "published": "Thu, 03 Dec 2026 21:42:27 +0000"
+      "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+      "published": "Fri, 04 Dec 2026 12:17:26 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-      "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 22:27:13 +0000"
+      "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+      "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 13:01:00 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash",
-      "url": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future",
-      "published": "Thu, 03 Dec 2026 23:10:11 +0000"
+      "title": "Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal",
+      "url": "https://bitcoinmagazine.com/news/metaplanet-sell-15-percent-bitcoin",
+      "published": "Fri, 04 Dec 2026 13:02:01 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
-      "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
-      "published": "Thu, 03 Dec 2026 22:06:03 +0000"
+      "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
+      "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
+      "published": "Fri, 04 Dec 2026 13:17:47 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
-      "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
-      "published": "Thu, 03 Dec 2026 18:27:37 +0000"
+      "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+      "published": "Fri, 04 Dec 2026 11:55:07 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 22:21:25 +0000"
+      "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+      "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 12:38:40 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Eric Yakes: Understanding Bitcoin’s Quantum Risk in the Age of AI",
-      "url": "https://bitcoinmagazine.com/videos/eric-yakes-understanding-bitcoins-quantum-risk-in-the-age-of-ai",
-      "published": "Thu, 03 Dec 2026 21:00:14 +0000"
+      "title": "Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin",
+      "url": "https://bitcoinmagazine.com/news/netherlands-bitcoin",
+      "published": "Fri, 04 Dec 2026 08:20:00 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
-      "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
-      "published": "Thu, 03 Dec 2026 21:16:02 +0000"
+      "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
+      "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
+      "published": "Fri, 04 Dec 2026 12:27:35 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-      "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
-      "published": "Thu, 03 Dec 2026 17:03:38 +0000"
+      "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+      "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+      "published": "Fri, 04 Dec 2026 11:20:46 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
-      "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 22:10:02 +0000"
+      "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+      "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 10:54:21 +0000"
     }
   ]
 }
