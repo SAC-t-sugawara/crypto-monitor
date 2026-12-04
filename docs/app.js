@@ -159,18 +159,44 @@ function renderTicker() {
       </div>`;
     })
     .join('');
+
+  const priceEl = $('snapshot-price');
+  if (priceEl) {
+    priceEl.textContent = fmt.pct(btcChg);
+    priceEl.className = `num ${btcChg > 0 ? 'up' : btcChg < 0 ? 'down' : 'flat'}`;
+  }
 }
 
 /* ------------------------------------------------------------ 判定・ゲージ */
+function renderSnapshot(latest) {
+  const a = latest.analysis || {};
+  const score = latest.sentiment_score ?? 0;
+  const tone = a.verdict_tone || 'neutral';
+  const snapshot = $('snapshot');
+  snapshot.className = `card snapshot tone-${tone}`;
+  $('snapshot-score').textContent = score;
+  $('snapshot-label').textContent = a.verdict_label || 'データ未取得';
+  $('snapshot-headline').textContent = a.headline || '分析データがありません。';
+  $('snapshot-tip').textContent = a.action_tip || '次回更新をお待ちください。';
+
+  const impact = a.bullish_btc_impact;
+  const flow = $('snapshot-flow');
+  flow.textContent = impact == null ? '—' : `${fmt.sign(impact, 0)} BTC`;
+  flow.className = `num ${impact > 0 ? 'up' : impact < 0 ? 'down' : 'flat'}`;
+
+  const fee = latest.fastest_fee;
+  const feeEl = $('snapshot-fee');
+  feeEl.textContent = fee == null ? '—' : `${fee} sat/vB`;
+  feeEl.className = `num ${fee <= 10 ? 'up' : fee >= 40 ? 'down' : 'flat'}`;
+}
+
 function renderVerdict(latest) {
   const a = latest.analysis || {};
   const score = latest.sentiment_score ?? 0;
   const card = $('verdict-card');
   card.className = `card verdict tone-${a.verdict_tone || 'neutral'}`;
 
-  // 数値カウントアップ
-  const scoreEl = $('score');
-  animateNumber(scoreEl, 0, score, 900, 0);
+  $('score').textContent = score;
 
   // ゲージ（半円・長さ 258）
   const LEN = 258;
@@ -224,18 +250,6 @@ function renderVerdict(latest) {
   const mom = a.price_momentum_7d;
   $('part-mom').textContent = mom == null ? '—' : fmt.pct(mom);
   $('part-mom').style.color = mom == null ? 'var(--text)' : mom > 0 ? 'var(--bull)' : 'var(--bear)';
-}
-
-function animateNumber(el, from, to, dur, digits, suffix = '') {
-  const start = performance.now();
-  function step(now) {
-    const p = Math.min(1, (now - start) / dur);
-    const eased = 1 - (1 - p) ** 3;
-    const v = from + (to - from) * eased;
-    el.textContent = v.toFixed(digits) + suffix;
-    if (p < 1) requestAnimationFrame(step);
-  }
-  requestAnimationFrame(step);
 }
 
 /* ------------------------------------------------------------ KPI */
@@ -439,12 +453,78 @@ function line(label, data, color, fill, width = 2, dash = [], axis = 'y') {
 let chart = null;
 let mode = 'impact';
 let rangeDays = 90;
+let visualView = 'map';
 
 const gridStyle = { color: 'rgba(255,255,255,.055)', drawTicks: false };
 const tickStyle = { color: '#7e8ba0', font: { size: 10, family: 'system-ui' }, padding: 6 };
 
 let chartRetry = 0;
+function renderChartFallback(rows) {
+  const fallback = $('chart-fallback');
+  const canvas = $('chart');
+  const values = rows
+    .map((d) => {
+      if (mode === 'impact') return d.bullish_btc_impact;
+      if (mode === 'fee') return d.fastest_fee;
+      if (mode === 'mempool') return d.mempool_vsize_mb;
+      return d.sentiment_score;
+    })
+    .filter((value) => value != null && !Number.isNaN(value));
+
+  if (!values.length) return;
+  const width = 1000;
+  const height = 220;
+  const pad = 12;
+  let min = Math.min(...values);
+  let max = Math.max(...values);
+  if (mode === 'impact') {
+    min = Math.min(min, 0);
+    max = Math.max(max, 0);
+  }
+  if (mode === 'score') {
+    min = 0;
+    max = 100;
+  }
+  const span = max - min || 1;
+  const points = values.map((value, index) => ({
+    x: pad + (index / Math.max(1, values.length - 1)) * (width - pad * 2),
+    y: pad + (1 - (value - min) / span) * (height - pad * 2),
+  }));
+  const pointList = points.map((point) => `${point.x.toFixed(1)},${point.y.toFixed(1)}`).join(' ');
+  const areaPoints = `${points[0].x},${height} ${pointList} ${points[points.length - 1].x},${height}`;
+  const last = values[values.length - 1];
+  const unit = MODES[mode].unit;
+  const color = mode === 'fee' ? '#5b8cff' : mode === 'mempool' ? '#f6c453' : '#22d3a6';
+  const zeroY = pad + (1 - (0 - min) / span) * (height - pad * 2);
+  const grids = [0.25, 0.5, 0.75]
+    .map((ratio) => `<line class="chart-grid" x1="0" y1="${height * ratio}" x2="${width}" y2="${height * ratio}"/>`)
+    .join('');
+  const zeroLine = mode === 'impact'
+    ? `<line class="chart-zero" x1="0" y1="${zeroY.toFixed(1)}" x2="${width}" y2="${zeroY.toFixed(1)}"/>`
+    : '';
+
+  fallback.innerHTML = `
+    <div class="chart-fallback-head">
+      <b class="num" style="color:${color}">${fmt.sign(last, mode === 'impact' ? 1 : 0)} ${unit}</b>
+      <span>最新値 ／ 直近${rangeDays}日</span>
+    </div>
+    <svg viewBox="0 0 ${width} ${height}" preserveAspectRatio="none" role="img" aria-label="${MODES[mode].label}">
+      ${grids}${zeroLine}
+      <polygon class="chart-area" points="${areaPoints}" fill="${color}"/>
+      <polyline class="chart-line" points="${pointList}" stroke="${color}"/>
+      <circle class="chart-dot" cx="${points[points.length - 1].x}" cy="${points[points.length - 1].y}" r="5" fill="${color}"/>
+    </svg>`;
+  fallback.style.display = 'block';
+  canvas.style.display = 'none';
+  $('legend').innerHTML = `<span class="lg"><i style="background:${color}"></i>${MODES[mode].label}</span>`;
+}
+
 function buildChart() {
+  const cfg = MODES[mode];
+  const rows = DATA.history.slice(-rangeDays);
+  if (!rows.length) return;
+  renderChartFallback(rows);
+
   if (typeof Chart === 'undefined') {
     chartRetry += 1;
     if (chartRetry <= 25) {
@@ -456,9 +536,8 @@ function buildChart() {
     return;
   }
   chartRetry = 0;
-  const cfg = MODES[mode];
-  const rows = DATA.history.slice(-rangeDays);
-  if (!rows.length) return;
+  $('chart-fallback').style.display = 'none';
+  $('chart').style.display = 'block';
 
   Chart.defaults.color = '#8d9aae';
   Chart.defaults.font.family = "'Hiragino Sans','Yu Gothic UI',system-ui,sans-serif";
@@ -570,7 +649,8 @@ function buildChart() {
     })
     .join('');
   $('chart-note').textContent = cfg.note;
-  $('chart-range-label').textContent = `直近${rangeDays}日`;
+  const rangeLabel = $('chart-range-label');
+  if (rangeLabel) rangeLabel.textContent = `直近${rangeDays}日`;
 }
 
 /* ------------------------------------------------------------ クジラ */
@@ -658,17 +738,112 @@ function renderFlow(latest) {
       const color = r.good > 0 ? 'var(--bull)' : r.good < 0 ? 'var(--bear)' : 'rgba(255,255,255,.28)';
       return `<div>
         <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline">
-          <span style="font-size:10.5px;color:#b8c4d4">${r.name}</span>
-          <span class="num" style="font-size:10.5px;font-weight:600;color:${color}">${fmt.sign(r.value, 2)} BTC</span>
+          <span style="font-size:12px;color:#c4cede">${r.name}</span>
+          <span class="num" style="font-size:12px;font-weight:650;color:${color}">${fmt.sign(r.value, 2)} BTC</span>
         </div>
         <div style="position:relative;height:5px;margin-top:4px;border-radius:3px;background:rgba(255,255,255,.05)">
           <div style="position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:rgba(255,255,255,.16)"></div>
           <div style="position:absolute;top:0;bottom:0;${r.value >= 0 ? `left:50%;width:${w}%` : `right:50%;width:${w}%`};background:${color};border-radius:3px;opacity:.85"></div>
         </div>
-        <div style="font-size:9px;color:var(--muted-2);margin-top:2px">${r.hint}</div>
+        <div style="font-size:10px;color:var(--muted);margin-top:3px">${r.hint}</div>
       </div>`;
     })
     .join('');
+}
+
+function renderFlowMap(latest) {
+  const whales = latest.whales || [];
+  const impact = latest.analysis?.bullish_btc_impact ?? 0;
+  const positions = [
+    { x: 135, y: 120 },
+    { x: 135, y: 385 },
+    { x: 865, y: 120 },
+    { x: 865, y: 385 },
+    { x: 500, y: 65 },
+  ];
+  const market = { x: 500, y: 285 };
+  const maxMove = Math.max(1, ...whales.map((whale) => Math.abs(whale.diff_btc || 0)));
+  const movementColor = (isBullish) => (isBullish ? '#22d3a6' : '#ff5e78');
+  const offsetPoint = (from, to, amount) => {
+    const dx = to.x - from.x;
+    const dy = to.y - from.y;
+    const length = Math.sqrt(dx * dx + dy * dy) || 1;
+    return { x: from.x + (dx / length) * amount, y: from.y + (dy / length) * amount };
+  };
+
+  const connections = whales
+    .map((whale, index) => {
+      const node = positions[index] || { x: 500 + (index - 2) * 145, y: 55 };
+      const diff = whale.diff_btc || 0;
+      if (!diff) {
+        return `<path class="map-link" d="M ${market.x} ${market.y} Q ${(market.x + node.x) / 2} ${(market.y + node.y) / 2 - 20} ${node.x} ${node.y}" stroke="#718096" stroke-width="3"/>`;
+      }
+
+      const flowsTowardNode = diff > 0;
+      const isBullish = whale.role === 'exchange' ? diff < 0 : diff > 0;
+      const from = flowsTowardNode ? market : node;
+      const to = flowsTowardNode ? node : market;
+      const start = offsetPoint(from, to, from === market ? 102 : 70);
+      const end = offsetPoint(to, from, to === market ? 102 : 70);
+      const bend = index % 2 ? 28 : -28;
+      const midpoint = { x: (start.x + end.x) / 2 + bend, y: (start.y + end.y) / 2 };
+      const color = movementColor(isBullish);
+      const width = 4 + (Math.abs(diff) / maxMove) * 6;
+      const meaning = isBullish ? '市場から吸収（強気寄り）' : '市場へ流入（売り圧力）';
+      const marker = isBullish ? 'arrow-bull' : 'arrow-bear';
+      return `<path class="map-link active ${Math.abs(diff) / maxMove > 0.7 ? 'strong' : ''}"
+          d="M ${start.x.toFixed(1)} ${start.y.toFixed(1)} Q ${midpoint.x.toFixed(1)} ${midpoint.y.toFixed(1)} ${end.x.toFixed(1)} ${end.y.toFixed(1)}"
+          stroke="${color}" stroke-width="${width.toFixed(1)}" marker-end="url(#${marker})">
+          <title>${escapeHtml(whale.name)}: ${fmt.sign(diff, 2)} BTC — ${meaning}</title>
+        </path>`;
+    })
+    .join('');
+
+  const nodes = whales
+    .map((whale, index) => {
+      const position = positions[index] || { x: 500 + (index - 2) * 145, y: 55 };
+      const diff = whale.diff_btc || 0;
+      const isBullish = whale.role === 'exchange' ? diff < 0 : diff > 0;
+      const color = !diff ? '#64748b' : movementColor(isBullish);
+      const role = whale.role === 'exchange' ? '取引所コールド' : '大口保有者';
+      const shortName = whale.name.length > 17 ? `${whale.name.slice(0, 16)}…` : whale.name;
+      const address = whale.address ? `${whale.address.slice(0, 7)}…${whale.address.slice(-5)}` : 'address unavailable';
+      return `<g class="map-node" transform="translate(${position.x} ${position.y})">
+        <circle class="node-halo" r="76" stroke="${color}"/>
+        <circle r="64" stroke="${color}"/>
+        <text class="node-role" y="-27" fill="${color}">${role}</text>
+        <text class="node-name" y="-3">${escapeHtml(shortName)}</text>
+        <text class="node-balance" y="22">${fmt.btc(whale.balance_btc, 0)} BTC</text>
+        <text class="node-diff" y="46" fill="${color}">${diff ? `${fmt.sign(diff, 1)} BTC` : '変化なし'}</text>
+        <text class="node-role" y="88">${escapeHtml(address)}</text>
+        <title>${escapeHtml(whale.name)}（${escapeHtml(whale.address || '')}）残高 ${fmt.btc(whale.balance_btc, 2)} BTC、前日比 ${fmt.sign(diff, 2)} BTC</title>
+      </g>`;
+    })
+    .join('');
+
+  const impactColor = impact > 0 ? 'var(--bull)' : impact < 0 ? 'var(--bear)' : 'var(--warn)';
+  const impactCaption = impact > 0 ? 'BTC の市場吸収' : impact < 0 ? 'BTC の売り圧力' : '目立った資金移動なし';
+  $('flow-map').innerHTML = `
+    <svg viewBox="0 0 1000 500" role="img" aria-label="監視クジラの残高変化から推定した資金フロー概念図">
+      <defs>
+        <marker id="arrow-bull" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+          <path d="M0,0 L0,6 L8,3 z" fill="#22d3a6"/>
+        </marker>
+        <marker id="arrow-bear" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+          <path d="M0,0 L0,6 L8,3 z" fill="#ff5e78"/>
+        </marker>
+      </defs>
+      ${connections}
+      <g>
+        <circle class="market-pulse" cx="${market.x}" cy="${market.y}" r="112"/>
+        <circle class="market-ring" cx="${market.x}" cy="${market.y}" r="102"/>
+        <text class="map-market-title" x="${market.x}" y="${market.y - 42}">BTC 市場</text>
+        <text class="map-market-sub" x="${market.x}" y="${market.y - 17}">取引所・流動性全体</text>
+        <text class="map-market-value" x="${market.x}" y="${market.y + 24}" fill="${impactColor}">${fmt.sign(impact, 0)}</text>
+        <text class="map-market-sub" x="${market.x}" y="${market.y + 49}">${impactCaption}</text>
+      </g>
+      ${nodes}
+    </svg>`;
 }
 
 /* ------------------------------------------------------------ ニュース */
@@ -794,12 +969,14 @@ async function init() {
 function renderAll() {
   $('updated-at').textContent = DATA.latest.updated_at || '—';
   renderTicker();
+  renderSnapshot(DATA.latest);
   renderVerdict(DATA.latest);
   renderKPIs(DATA.latest, DATA.history);
   renderWhales(DATA.latest);
   renderFlow(DATA.latest);
+  renderFlowMap(DATA.latest);
   renderNews(DATA.latest);
-  buildChart();
+  if (visualView === 'history') buildChart();
 }
 
 /* イベント */
@@ -820,6 +997,16 @@ document.addEventListener('DOMContentLoaded', () => {
     btn.classList.add('on');
     rangeDays = Number(btn.dataset.days);
     buildChart();
+  });
+
+  $('visual-tabs').addEventListener('click', (e) => {
+    const button = e.target.closest('button[data-view]');
+    if (!button) return;
+    visualView = button.dataset.view;
+    document.querySelectorAll('#visual-tabs button').forEach((item) => item.classList.toggle('on', item === button));
+    $('map-view').classList.toggle('is-hidden', visualView !== 'map');
+    $('history-view').classList.toggle('is-hidden', visualView !== 'history');
+    if (visualView === 'history') requestAnimationFrame(buildChart);
   });
 
   $('btn-csv').addEventListener('click', exportCSV);
