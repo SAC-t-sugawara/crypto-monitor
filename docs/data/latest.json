@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-05",
-  "updated_at": "2026-12-05 15:18 JST",
-  "updated_at_iso": "2026-12-05T15:18:47+09:00",
-  "generated_at_unix": 1796451527,
-  "fastest_fee": 5,
-  "half_hour_fee": 4,
-  "hour_fee": 3,
-  "economy_fee": 2,
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06 15:03 JST",
+  "updated_at_iso": "2026-12-06T15:03:14+09:00",
+  "generated_at_unix": 1796536994,
+  "fastest_fee": 3,
+  "half_hour_fee": 3,
+  "hour_fee": 1,
+  "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 89201,
-  "mempool_vsize_mb": 36.96,
-  "mempool_total_fee_btc": 0.144,
-  "difficulty_change_est": -6.575,
-  "difficulty_remaining_blocks": 935,
+  "mempool_tx_count": 77720,
+  "mempool_vsize_mb": 33.03,
+  "mempool_total_fee_btc": 0.08,
+  "difficulty_change_est": -6.273,
+  "difficulty_remaining_blocks": 798,
   "difficulty_retarget_at": "2026-12-12",
-  "block_height": 978841,
+  "block_height": 978978,
   "source": "coingecko",
-  "btc_usd": 44769.0,
-  "btc_jpy": 7195505.0,
-  "btc_change_24h": -13.67,
-  "eth_usd": 1407.95,
-  "sol_usd": 57.81,
+  "btc_usd": 43944.0,
+  "btc_jpy": 7062976.0,
+  "btc_change_24h": -1.03,
+  "eth_usd": 1388.15,
+  "sol_usd": 58.76,
   "usdjpy": 160.73,
-  "bullish_btc_impact": -13264.04,
+  "bullish_btc_impact": -7406.44,
   "sentiment_score": 5,
   "whales": [
     {
@@ -54,11 +54,11 @@
       "role": "exchange",
       "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
       "note": "バイナンス系のコールドウォレット",
-      "balance_btc": 188448.1974,
+      "balance_btc": 195854.6364,
       "stale": false,
-      "tx_count": 724,
+      "tx_count": 727,
       "last_seen": null,
-      "diff_btc": 13264.038,
+      "diff_btc": 7406.439,
       "signal": "bearish"
     },
     {
@@ -94,21 +94,21 @@
       "whale_impact_points": -38.0,
       "price_momentum_points": -11.99
     },
-    "bullish_btc_impact": -13264.04,
-    "exchange_netflow_btc": 13264.04,
+    "bullish_btc_impact": -7406.44,
+    "exchange_netflow_btc": 7406.44,
     "holder_netflow_btc": 0.0,
-    "total_moved_btc": 13264.04,
+    "total_moved_btc": 7406.44,
     "bullish_votes": 0,
     "bearish_votes": 1,
-    "price_momentum_7d": -39.36,
-    "avg_fee_7d": 5.9,
-    "headline": "取引所流入などで実質 13,264 BTC 分の売り圧力を検知。短期的な下押しに注意してください。",
-    "action_tip": "送金チャンス：手数料が 5 sat/vB と割安です。ウォレット移動に最適。",
+    "price_momentum_7d": -41.6,
+    "avg_fee_7d": 4.9,
+    "headline": "取引所流入などで実質 7,406 BTC 分の売り圧力を検知。短期的な下押しに注意してください。",
+    "action_tip": "送金チャンス：手数料が 3 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
-      "監視クジラ全体の総移動ボリューム: 13,264.0 BTC",
-      "取引所ネットフロー: +13,264.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: -6.58%"
+      "監視クジラ全体の総移動ボリューム: 7,406.4 BTC",
+      "取引所ネットフロー: +7,406.4 BTC（プラス＝流入＝売り圧力）",
+      "次回難易度調整の予想変動率: -6.27%"
     ],
     "score_prev": 5,
     "score_delta": 0
@@ -116,15 +116,39 @@
   "news": [
     {
       "source": "CoinDesk",
-      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-      "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-      "published": "Sat, 05 Dec 2026 02:11:09 +0000"
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "published": "Sat, 05 Dec 2026 17:56:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-      "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 22:46:06 +0000"
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 05 Dec 2026 14:31:00 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
+      "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+      "published": "Sat, 05 Dec 2026 19:48:22 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+      "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+      "published": "Sat, 05 Dec 2026 17:01:02 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+      "published": "Sat, 05 Dec 2026 16:10:48 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 05 Dec 2026 14:23:00 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -134,45 +158,21 @@
     },
     {
       "source": "Decrypt",
-      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-      "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-      "published": "Fri, 04 Dec 2026 22:06:02 +0000"
+      "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+      "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+      "published": "Sat, 05 Dec 2026 16:01:02 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-      "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
-      "published": "Sat, 05 Dec 2026 01:33:03 +0000"
+      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+      "published": "Sat, 05 Dec 2026 14:28:51 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 22:28:34 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff",
-      "url": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
-      "published": "Sat, 05 Dec 2026 02:00:00 +0000"
-    },
-    {
-      "source": "Decrypt",
-      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-      "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
-      "published": "Fri, 04 Dec 2026 21:05:03 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-      "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
-      "published": "Fri, 04 Dec 2026 23:59:34 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-      "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 21:48:33 +0000"
+      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 05 Dec 2026 10:23:00 +0000"
     }
   ]
 }

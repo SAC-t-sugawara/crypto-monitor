@@ -1,117 +1,5 @@
 [
  {
-  "date": "2026-09-06",
-  "updated_at": "2026-09-06 09:04 JST",
-  "updated_at_iso": "2026-09-06T09:04:00+09:00",
-  "generated_at_unix": 1788653040,
-  "fastest_fee": 12,
-  "half_hour_fee": 11,
-  "hour_fee": 10,
-  "economy_fee": 5,
-  "minimum_fee": 1,
-  "mempool_tx_count": 27134,
-  "mempool_vsize_mb": 10.21,
-  "mempool_total_fee_btc": 0.043,
-  "difficulty_change_est": 4.22,
-  "difficulty_remaining_blocks": 1696,
-  "difficulty_retarget_at": "2026-09-14",
-  "block_height": 925676,
-  "source": "coingecko",
-  "btc_usd": 90119.1,
-  "btc_jpy": 13734151.0,
-  "btc_change_24h": -4.99,
-  "eth_usd": 3018.99,
-  "sol_usd": 178.44,
-  "usdjpy": 152.4,
-  "bullish_btc_impact": 18.34,
-  "sentiment_score": 52,
-  "whales": [
-   {
-    "name": "Bitfinex Cold",
-    "role": "exchange",
-    "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
-    "note": "ビットフィネックスのコールドウォレットとして知られるアドレス",
-    "balance_btc": 168547.38,
-    "diff_btc": -5.07,
-    "signal": "bullish",
-    "tx_count": 416,
-    "stale": false
-   },
-   {
-    "name": "Binance Cold",
-    "role": "exchange",
-    "address": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
-    "note": "バイナンスのコールドウォレットとして知られるアドレス",
-    "balance_btc": 94244.84,
-    "diff_btc": -27.54,
-    "signal": "bullish",
-    "tx_count": 1208,
-    "stale": false
-   },
-   {
-    "name": "Binance Cold 2",
-    "role": "exchange",
-    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
-    "note": "バイナンス系のコールドウォレット",
-    "balance_btc": 41198.07,
-    "diff_btc": -20.98,
-    "signal": "bullish",
-    "tx_count": 870,
-    "stale": false
-   },
-   {
-    "name": "1Feex（休眠クジラ）",
-    "role": "holder",
-    "address": "1FeexV6bAHb8ybZjqQMjJrcCrHGW9sb6uF",
-    "note": "約8万BTCを長期保有する休眠アドレス",
-    "balance_btc": 80114.49,
-    "diff_btc": 12.05,
-    "signal": "bullish",
-    "tx_count": 12,
-    "stale": false
-   },
-   {
-    "name": "1LdRcd（古参大口）",
-    "role": "holder",
-    "address": "1LdRcdxfbSnmCYYNdeYpUnztiYzVfBEQeC",
-    "note": "古参の大口保有アドレス",
-    "balance_btc": 25096.48,
-    "diff_btc": -47.3,
-    "signal": "bearish",
-    "tx_count": 41,
-    "stale": false
-   }
-  ],
-  "analysis": {
-   "verdict_label": "中立・様子見ムード",
-   "verdict_tone": "neutral",
-   "sentiment_score": 52,
-   "score_components": {
-    "whale_impact_points": 2.32,
-    "price_momentum_points": 0.0
-   },
-   "bullish_btc_impact": 18.34,
-   "exchange_netflow_btc": -53.59,
-   "holder_netflow_btc": -35.25,
-   "total_moved_btc": 112.94,
-   "bullish_votes": 4,
-   "bearish_votes": 1,
-   "price_momentum_7d": null,
-   "avg_fee_7d": 12.6,
-   "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
-   "action_tip": "ネットワーク正常：手数料は平均並みの 12 sat/vB で安定稼働中。",
-   "action_tip_tone": "neutral",
-   "score_prev": 78,
-   "score_delta": -26,
-   "details": [
-    "監視クジラ全体の総移動ボリューム: 112.9 BTC",
-    "取引所ネットフロー: -53.6 BTC（プラス＝流入＝売り圧力）",
-    "次回難易度調整の予想変動率: +4.22%"
-   ]
-  },
-  "news": []
- },
- {
   "date": "2026-09-07",
   "updated_at": "2026-09-07 09:03 JST",
   "updated_at_iso": "2026-09-07T09:03:00+09:00",
@@ -10406,6 +10294,184 @@
     "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
     "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 04 Dec 2026 21:48:33 +0000"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06 15:03 JST",
+  "updated_at_iso": "2026-12-06T15:03:14+09:00",
+  "generated_at_unix": 1796536994,
+  "fastest_fee": 3,
+  "half_hour_fee": 3,
+  "hour_fee": 1,
+  "economy_fee": 1,
+  "minimum_fee": 1,
+  "mempool_tx_count": 77720,
+  "mempool_vsize_mb": 33.03,
+  "mempool_total_fee_btc": 0.08,
+  "difficulty_change_est": -6.273,
+  "difficulty_remaining_blocks": 798,
+  "difficulty_retarget_at": "2026-12-12",
+  "block_height": 978978,
+  "source": "coingecko",
+  "btc_usd": 43944.0,
+  "btc_jpy": 7062976.0,
+  "btc_change_24h": -1.03,
+  "eth_usd": 1388.15,
+  "sol_usd": 58.76,
+  "usdjpy": 160.73,
+  "bullish_btc_impact": -7406.44,
+  "sentiment_score": 5,
+  "whales": [
+   {
+    "name": "Bitfinex Cold",
+    "role": "exchange",
+    "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+    "note": "ビットフィネックスのコールドウォレットとして知られるアドレス",
+    "balance_btc": 248597.5932,
+    "stale": false,
+    "tx_count": 5600,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "Binance Cold",
+    "role": "exchange",
+    "address": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
+    "note": "バイナンスのコールドウォレットとして知られるアドレス",
+    "balance_btc": 157010.0834,
+    "stale": false,
+    "tx_count": 357,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "Binance Cold 2",
+    "role": "exchange",
+    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
+    "note": "バイナンス系のコールドウォレット",
+    "balance_btc": 195854.6364,
+    "stale": false,
+    "tx_count": 727,
+    "last_seen": null,
+    "diff_btc": 7406.439,
+    "signal": "bearish"
+   },
+   {
+    "name": "1Feex（休眠クジラ）",
+    "role": "holder",
+    "address": "1FeexV6bAHb8ybZjqQMjJrcCrHGW9sb6uF",
+    "note": "約8万BTCを長期保有する休眠アドレス",
+    "balance_btc": 79957.2687,
+    "stale": false,
+    "tx_count": 699,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "1LdRcd（古参大口）",
+    "role": "holder",
+    "address": "1LdRcdxfbSnmCYYNdeYpUnztiYzVfBEQeC",
+    "note": "古参の大口保有アドレス",
+    "balance_btc": 53880.0667,
+    "stale": false,
+    "tx_count": 269,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   }
+  ],
+  "analysis": {
+   "verdict_label": "警戒シグナル（売り圧力上昇）",
+   "verdict_tone": "bearish",
+   "sentiment_score": 5,
+   "score_components": {
+    "whale_impact_points": -38.0,
+    "price_momentum_points": -11.99
+   },
+   "bullish_btc_impact": -7406.44,
+   "exchange_netflow_btc": 7406.44,
+   "holder_netflow_btc": 0.0,
+   "total_moved_btc": 7406.44,
+   "bullish_votes": 0,
+   "bearish_votes": 1,
+   "price_momentum_7d": -41.6,
+   "avg_fee_7d": 4.9,
+   "headline": "取引所流入などで実質 7,406 BTC 分の売り圧力を検知。短期的な下押しに注意してください。",
+   "action_tip": "送金チャンス：手数料が 3 sat/vB と割安です。ウォレット移動に最適。",
+   "action_tip_tone": "good",
+   "details": [
+    "監視クジラ全体の総移動ボリューム: 7,406.4 BTC",
+    "取引所ネットフロー: +7,406.4 BTC（プラス＝流入＝売り圧力）",
+    "次回難易度調整の予想変動率: -6.27%"
+   ],
+   "score_prev": 5,
+   "score_delta": 0
+  },
+  "news": [
+   {
+    "source": "CoinDesk",
+    "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+    "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+    "published": "Sat, 05 Dec 2026 17:56:00 +0000"
+   },
+   {
+    "source": "Cointelegraph",
+    "title": "Here’s what happened in crypto today",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Sat, 05 Dec 2026 14:31:00 +0000"
+   },
+   {
+    "source": "Bitcoin Magazine",
+    "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
+    "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+    "published": "Sat, 05 Dec 2026 19:48:22 +0000"
+   },
+   {
+    "source": "Decrypt",
+    "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+    "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+    "published": "Sat, 05 Dec 2026 17:01:02 +0000"
+   },
+   {
+    "source": "CoinDesk",
+    "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+    "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+    "published": "Sat, 05 Dec 2026 16:10:48 +0000"
+   },
+   {
+    "source": "Cointelegraph",
+    "title": "Binance announces post-quantum upgrade for blockchain security",
+    "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Sat, 05 Dec 2026 14:23:00 +0000"
+   },
+   {
+    "source": "Bitcoin Magazine",
+    "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
+    "url": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
+    "published": "Sat, 05 Dec 2026 02:30:00 +0000"
+   },
+   {
+    "source": "Decrypt",
+    "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+    "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+    "published": "Sat, 05 Dec 2026 16:01:02 +0000"
+   },
+   {
+    "source": "CoinDesk",
+    "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+    "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+    "published": "Sat, 05 Dec 2026 14:28:51 +0000"
+   },
+   {
+    "source": "Cointelegraph",
+    "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+    "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Sat, 05 Dec 2026 10:23:00 +0000"
    }
   ]
  }
