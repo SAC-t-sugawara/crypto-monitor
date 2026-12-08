@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-07",
-  "updated_at": "2026-12-07 15:32 JST",
-  "updated_at_iso": "2026-12-07T15:32:47+09:00",
-  "generated_at_unix": 1796625167,
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08 18:59 JST",
+  "updated_at_iso": "2026-12-08T18:59:27+09:00",
+  "generated_at_unix": 1796723967,
   "fastest_fee": 2,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 93435,
-  "mempool_vsize_mb": 34.55,
-  "mempool_total_fee_btc": 0.055,
-  "difficulty_change_est": -5.633,
-  "difficulty_remaining_blocks": 651,
+  "mempool_tx_count": 86464,
+  "mempool_vsize_mb": 33.43,
+  "mempool_total_fee_btc": 0.061,
+  "difficulty_change_est": -6.588,
+  "difficulty_remaining_blocks": 511,
   "difficulty_retarget_at": "2026-12-12",
-  "block_height": 979125,
+  "block_height": 979265,
   "source": "coingecko",
-  "btc_usd": 48189.0,
-  "btc_jpy": 7746278.0,
-  "btc_change_24h": 9.67,
-  "eth_usd": 1493.24,
-  "sol_usd": 62.0,
-  "usdjpy": 160.75,
-  "bullish_btc_impact": 246939.98,
+  "btc_usd": 47556.0,
+  "btc_jpy": 7636393.0,
+  "btc_change_24h": -1.13,
+  "eth_usd": 1443.9,
+  "sol_usd": 60.07,
+  "usdjpy": 160.58,
+  "bullish_btc_impact": 14428.94,
   "sentiment_score": 76,
   "whales": [
     {
@@ -34,8 +34,8 @@
       "stale": false,
       "tx_count": 5612,
       "last_seen": null,
-      "diff_btc": -248597.5536,
-      "signal": "bullish"
+      "diff_btc": 0.0,
+      "signal": "flat"
     },
     {
       "name": "Binance Cold",
@@ -54,12 +54,12 @@
       "role": "exchange",
       "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
       "note": "バイナンス系のコールドウォレット",
-      "balance_btc": 197512.2114,
+      "balance_btc": 183083.2674,
       "stale": false,
-      "tx_count": 728,
+      "tx_count": 729,
       "last_seen": null,
-      "diff_btc": 1657.575,
-      "signal": "bearish"
+      "diff_btc": -14428.944,
+      "signal": "bullish"
     },
     {
       "name": "1Feex（休眠クジラ）",
@@ -92,81 +92,87 @@
     "sentiment_score": 76,
     "score_components": {
       "whale_impact_points": 38.0,
-      "price_momentum_points": -11.59
+      "price_momentum_points": -11.69
     },
-    "bullish_btc_impact": 246939.98,
-    "exchange_netflow_btc": -246939.98,
+    "bullish_btc_impact": 14428.94,
+    "exchange_netflow_btc": -14428.94,
     "holder_netflow_btc": 0.0,
-    "total_moved_btc": 250255.13,
+    "total_moved_btc": 14428.94,
     "bullish_votes": 1,
-    "bearish_votes": 1,
-    "price_momentum_7d": -20.26,
-    "avg_fee_7d": 3.9,
-    "headline": "クジラが市場から実質 246,940 BTC 分を吸収中。売り圧力は低下しています。",
+    "bearish_votes": 0,
+    "price_momentum_7d": -21.64,
+    "avg_fee_7d": 2.9,
+    "headline": "クジラが市場から実質 14,429 BTC 分を吸収中。売り圧力は低下しています。",
     "action_tip": "送金チャンス：手数料が 2 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
-      "監視クジラ全体の総移動ボリューム: 250,255.1 BTC",
-      "取引所ネットフロー: -246,940.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: -5.63%"
+      "監視クジラ全体の総移動ボリューム: 14,428.9 BTC",
+      "取引所ネットフロー: -14,428.9 BTC（プラス＝流入＝売り圧力）",
+      "次回難易度調整の予想変動率: -6.59%"
     ],
-    "score_prev": 5,
-    "score_delta": 71
+    "score_prev": 76,
+    "score_delta": 0
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
-      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
-      "published": "Mon, 07 Dec 2026 05:27:16 +0000"
+      "title": "Aptos targets quantum-resistant wallets by year-end as crypto grapples with encryption fears",
+      "url": "https://www.coindesk.com/tech/2026/12/04/aptos-targets-quantum-resistant-wallets-by-year-end-as-crypto-grapples-with-encryption-fears",
+      "published": "Tue, 08 Dec 2026 09:54:03 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "BN254 explained: What Ethereum’s warning means for crypto",
-      "url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 07 Dec 2026 06:00:11 +0000"
+      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+      "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 08:31:57 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
-      "url": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
-      "published": "Sun, 06 Dec 2026 18:00:00 +0000"
+      "title": "Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot",
+      "url": "https://bitcoinmagazine.com/videos/danielle-dimartino-booth-freezing-credit-could-force-a-2019-style-fed-pivot",
+      "published": "Mon, 07 Dec 2026 23:30:08 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+      "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+      "published": "Mon, 07 Dec 2026 22:31:03 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "U.K. Highstreet lender Lloyds Bank joins the FCA’s crypto asset register",
-      "url": "https://www.coindesk.com/business/2026/12/07/u-k-highstreet-lender-lloyds-bank-joins-the-fca-s-crypto-asset-register",
-      "published": "Mon, 07 Dec 2026 05:15:43 +0000"
+      "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
+      "url": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
+      "published": "Tue, 08 Dec 2026 05:29:43 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-      "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 07 Dec 2026 00:57:00 +0000"
+      "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+      "url": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 07:43:49 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
-      "published": "Sun, 06 Dec 2026 16:09:43 +0000"
+      "title": "Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate",
+      "url": "https://bitcoinmagazine.com/videos/satoshis-fortune-bitcoins-post-quantum-debate",
+      "published": "Mon, 07 Dec 2026 22:30:35 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
+      "url": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
+      "published": "Mon, 07 Dec 2026 21:36:04 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "XRP Ledger tests quantum-safe security without restarting its network",
-      "url": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
-      "published": "Mon, 07 Dec 2026 05:02:08 +0000"
+      "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+      "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
+      "published": "Tue, 08 Dec 2026 05:21:11 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-      "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 06 Dec 2026 23:49:31 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
-      "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
-      "published": "Sat, 05 Dec 2026 19:48:22 +0000"
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 06:00:00 +0000"
     }
   ]
 }
