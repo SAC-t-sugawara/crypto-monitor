@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08 18:59 JST",
-  "updated_at_iso": "2026-12-08T18:59:27+09:00",
-  "generated_at_unix": 1796723967,
-  "fastest_fee": 2,
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09 18:57 JST",
+  "updated_at_iso": "2026-12-09T18:57:14+09:00",
+  "generated_at_unix": 1796810234,
+  "fastest_fee": 3,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 86464,
-  "mempool_vsize_mb": 33.43,
-  "mempool_total_fee_btc": 0.061,
-  "difficulty_change_est": -6.588,
-  "difficulty_remaining_blocks": 511,
+  "mempool_tx_count": 79802,
+  "mempool_vsize_mb": 33.31,
+  "mempool_total_fee_btc": 0.071,
+  "difficulty_change_est": -6.264,
+  "difficulty_remaining_blocks": 371,
   "difficulty_retarget_at": "2026-12-12",
-  "block_height": 979265,
+  "block_height": 979405,
   "source": "coingecko",
-  "btc_usd": 47556.0,
-  "btc_jpy": 7636393.0,
-  "btc_change_24h": -1.13,
-  "eth_usd": 1443.9,
-  "sol_usd": 60.07,
-  "usdjpy": 160.58,
-  "bullish_btc_impact": 14428.94,
-  "sentiment_score": 76,
+  "btc_usd": 48148.0,
+  "btc_jpy": 7762475.0,
+  "btc_change_24h": 1.23,
+  "eth_usd": 1435.49,
+  "sol_usd": 60.15,
+  "usdjpy": 161.22,
+  "bullish_btc_impact": -0.0,
+  "sentiment_score": 38,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -54,12 +54,12 @@
       "role": "exchange",
       "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
       "note": "バイナンス系のコールドウォレット",
-      "balance_btc": 183083.2674,
+      "balance_btc": 183083.2685,
       "stale": false,
-      "tx_count": 729,
+      "tx_count": 730,
       "last_seen": null,
-      "diff_btc": -14428.944,
-      "signal": "bullish"
+      "diff_btc": 0.0011,
+      "signal": "flat"
     },
     {
       "name": "1Feex（休眠クジラ）",
@@ -87,92 +87,92 @@
     }
   ],
   "analysis": {
-    "verdict_label": "強気シグナル（買い蓄積優勢）",
-    "verdict_tone": "bullish",
-    "sentiment_score": 76,
+    "verdict_label": "中立・様子見ムード",
+    "verdict_tone": "neutral",
+    "sentiment_score": 38,
     "score_components": {
-      "whale_impact_points": 38.0,
-      "price_momentum_points": -11.69
+      "whale_impact_points": -0.0,
+      "price_momentum_points": -11.62
     },
-    "bullish_btc_impact": 14428.94,
-    "exchange_netflow_btc": -14428.94,
+    "bullish_btc_impact": -0.0,
+    "exchange_netflow_btc": 0.0,
     "holder_netflow_btc": 0.0,
-    "total_moved_btc": 14428.94,
-    "bullish_votes": 1,
+    "total_moved_btc": 0.0,
+    "bullish_votes": 0,
     "bearish_votes": 0,
-    "price_momentum_7d": -21.64,
+    "price_momentum_7d": -20.66,
     "avg_fee_7d": 2.9,
-    "headline": "クジラが市場から実質 14,429 BTC 分を吸収中。売り圧力は低下しています。",
-    "action_tip": "送金チャンス：手数料が 2 sat/vB と割安です。ウォレット移動に最適。",
+    "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
+    "action_tip": "送金チャンス：手数料が 3 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
-      "監視クジラ全体の総移動ボリューム: 14,428.9 BTC",
-      "取引所ネットフロー: -14,428.9 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: -6.59%"
+      "監視クジラ全体の総移動ボリューム: 0.0 BTC",
+      "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
+      "次回難易度調整の予想変動率: -6.26%"
     ],
     "score_prev": 76,
-    "score_delta": 0
+    "score_delta": -38
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "Aptos targets quantum-resistant wallets by year-end as crypto grapples with encryption fears",
-      "url": "https://www.coindesk.com/tech/2026/12/04/aptos-targets-quantum-resistant-wallets-by-year-end-as-crypto-grapples-with-encryption-fears",
-      "published": "Tue, 08 Dec 2026 09:54:03 +0000"
+      "title": "XRP Ledger catches a flaw that could have charged borrowers twice before lending launch",
+      "url": "https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch",
+      "published": "Wed, 09 Dec 2026 08:07:41 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-      "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 08 Dec 2026 08:31:57 +0000"
+      "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 09 Dec 2026 08:56:39 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot",
-      "url": "https://bitcoinmagazine.com/videos/danielle-dimartino-booth-freezing-credit-could-force-a-2019-style-fed-pivot",
-      "published": "Mon, 07 Dec 2026 23:30:08 +0000"
+      "title": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
+      "url": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
+      "published": "Tue, 08 Dec 2026 23:23:58 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-      "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
-      "published": "Mon, 07 Dec 2026 22:31:03 +0000"
+      "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+      "url": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+      "published": "Wed, 09 Dec 2026 09:49:02 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
-      "url": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
-      "published": "Tue, 08 Dec 2026 05:29:43 +0000"
+      "title": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
+      "url": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks",
+      "published": "Wed, 09 Dec 2026 07:22:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-      "url": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 08 Dec 2026 07:43:49 +0000"
+      "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+      "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 09 Dec 2026 08:20:00 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate",
-      "url": "https://bitcoinmagazine.com/videos/satoshis-fortune-bitcoins-post-quantum-debate",
-      "published": "Mon, 07 Dec 2026 22:30:35 +0000"
+      "title": "Bitcoin: The Whales Have Arrived",
+      "url": "https://bitcoinmagazine.com/videos/bitcoin-the-whales-have-arrived",
+      "published": "Tue, 08 Dec 2026 23:15:18 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
-      "url": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
-      "published": "Mon, 07 Dec 2026 21:36:04 +0000"
+      "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+      "url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+      "published": "Tue, 08 Dec 2026 21:46:03 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
-      "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
-      "published": "Tue, 08 Dec 2026 05:21:11 +0000"
+      "title": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
+      "url": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange",
+      "published": "Wed, 09 Dec 2026 07:09:51 +0000"
     },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 08 Dec 2026 06:00:00 +0000"
+      "published": "Wed, 09 Dec 2026 06:00:00 +0000"
     }
   ]
 }
