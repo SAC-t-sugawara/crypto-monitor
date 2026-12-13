@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-12",
-  "updated_at": "2026-12-12 22:51 JST",
-  "updated_at_iso": "2026-12-12T22:51:54+09:00",
-  "generated_at_unix": 1797083514,
-  "fastest_fee": 1,
+  "date": "2026-12-13",
+  "updated_at": "2026-12-13 20:55 JST",
+  "updated_at_iso": "2026-12-13T20:55:19+09:00",
+  "generated_at_unix": 1797162919,
+  "fastest_fee": 2,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 75285,
-  "mempool_vsize_mb": 31.29,
-  "mempool_total_fee_btc": 0.046,
-  "difficulty_change_est": -0.828,
-  "difficulty_remaining_blocks": 1970,
+  "mempool_tx_count": 90250,
+  "mempool_vsize_mb": 35.05,
+  "mempool_total_fee_btc": 0.057,
+  "difficulty_change_est": 1.571,
+  "difficulty_remaining_blocks": 1821,
   "difficulty_retarget_at": "2026-12-26",
-  "block_height": 979822,
+  "block_height": 979971,
   "source": "coingecko",
-  "btc_usd": 47850.0,
-  "btc_jpy": 7722249.0,
-  "btc_change_24h": 2.69,
-  "eth_usd": 1467.6,
-  "sol_usd": 57.91,
+  "btc_usd": 47677.0,
+  "btc_jpy": 7694331.0,
+  "btc_change_24h": -0.01,
+  "eth_usd": 1474.71,
+  "sol_usd": 57.5,
   "usdjpy": 161.38,
-  "bullish_btc_impact": -0.0,
-  "sentiment_score": 57,
+  "bullish_btc_impact": 0.0,
+  "sentiment_score": 58,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -34,7 +34,7 @@
       "stale": false,
       "tx_count": 5614,
       "last_seen": null,
-      "diff_btc": 0.0001,
+      "diff_btc": 0.0,
       "signal": "flat"
     },
     {
@@ -44,7 +44,7 @@
       "note": "バイナンスのコールドウォレットとして知られるアドレス",
       "balance_btc": 157010.0834,
       "stale": false,
-      "tx_count": 357,
+      "tx_count": 358,
       "last_seen": null,
       "diff_btc": 0.0,
       "signal": "flat"
@@ -89,42 +89,66 @@
   "analysis": {
     "verdict_label": "中立・様子見ムード",
     "verdict_tone": "neutral",
-    "sentiment_score": 57,
+    "sentiment_score": 58,
     "score_components": {
-      "whale_impact_points": -0.0,
-      "price_momentum_points": 7.16
+      "whale_impact_points": 0.0,
+      "price_momentum_points": 8.29
     },
-    "bullish_btc_impact": -0.0,
+    "bullish_btc_impact": 0.0,
     "exchange_netflow_btc": 0.0,
     "holder_netflow_btc": 0.0,
     "total_moved_btc": 0.0,
     "bullish_votes": 0,
     "bearish_votes": 0,
-    "price_momentum_7d": 6.88,
-    "avg_fee_7d": 3.4,
+    "price_momentum_7d": 8.49,
+    "avg_fee_7d": 2.9,
     "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
-    "action_tip": "送金チャンス：手数料が 1 sat/vB と割安です。ウォレット移動に最適。",
+    "action_tip": "送金チャンス：手数料が 2 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
       "監視クジラ全体の総移動ボリューム: 0.0 BTC",
       "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: -0.83%"
+      "次回難易度調整の予想変動率: +1.57%"
     ],
-    "score_prev": 79,
-    "score_delta": -22
+    "score_prev": 57,
+    "score_delta": 1
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-      "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-      "published": "Sat, 12 Dec 2026 13:38:00 +0000"
+      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+      "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+      "published": "Sat, 12 Dec 2026 18:55:27 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 12 Dec 2026 13:19:00 +0000"
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 13 Dec 2026 10:11:00 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
+      "url": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
+      "published": "Sat, 12 Dec 2026 15:00:16 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+      "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+      "published": "Sat, 12 Dec 2026 15:01:03 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+      "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+      "published": "Sat, 12 Dec 2026 17:43:48 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 13 Dec 2026 07:07:00 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -140,39 +164,15 @@
     },
     {
       "source": "CoinDesk",
-      "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
-      "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
-      "published": "Fri, 11 Dec 2026 23:38:01 +0000"
+      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+      "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+      "published": "Sat, 12 Dec 2026 17:16:39 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-      "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 12 Dec 2026 12:02:00 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act",
-      "url": "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto",
-      "published": "Fri, 11 Dec 2026 18:40:20 +0000"
-    },
-    {
-      "source": "Decrypt",
-      "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
-      "url": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
-      "published": "Fri, 11 Dec 2026 14:02:30 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
-      "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
-      "published": "Fri, 11 Dec 2026 19:29:53 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-      "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 12 Dec 2026 09:13:00 +0000"
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 12 Dec 2026 13:19:00 +0000"
     }
   ]
 }

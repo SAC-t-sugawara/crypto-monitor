@@ -1,117 +1,5 @@
 [
  {
-  "date": "2026-09-13",
-  "updated_at": "2026-09-13 09:20 JST",
-  "updated_at_iso": "2026-09-13T09:20:00+09:00",
-  "generated_at_unix": 1789258800,
-  "fastest_fee": 14,
-  "half_hour_fee": 13,
-  "hour_fee": 12,
-  "economy_fee": 6,
-  "minimum_fee": 1,
-  "mempool_tx_count": 34707,
-  "mempool_vsize_mb": 13.39,
-  "mempool_total_fee_btc": 0.056,
-  "difficulty_change_est": -1.17,
-  "difficulty_remaining_blocks": 1805,
-  "difficulty_retarget_at": "2026-09-20",
-  "block_height": 926684,
-  "source": "coingecko",
-  "btc_usd": 86613.28,
-  "btc_jpy": 13199864.0,
-  "btc_change_24h": 0.54,
-  "eth_usd": 2901.54,
-  "sol_usd": 171.49,
-  "usdjpy": 152.4,
-  "bullish_btc_impact": 16.86,
-  "sentiment_score": 48,
-  "whales": [
-   {
-    "name": "Bitfinex Cold",
-    "role": "exchange",
-    "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
-    "note": "ビットフィネックスのコールドウォレットとして知られるアドレス",
-    "balance_btc": 168562.15,
-    "diff_btc": -74.84,
-    "signal": "bullish",
-    "tx_count": 416,
-    "stale": false
-   },
-   {
-    "name": "Binance Cold",
-    "role": "exchange",
-    "address": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
-    "note": "バイナンスのコールドウォレットとして知られるアドレス",
-    "balance_btc": 94074.89,
-    "diff_btc": -16.91,
-    "signal": "bullish",
-    "tx_count": 1208,
-    "stale": false
-   },
-   {
-    "name": "Binance Cold 2",
-    "role": "exchange",
-    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
-    "note": "バイナンス系のコールドウォレット",
-    "balance_btc": 41320.13,
-    "diff_btc": 78.05,
-    "signal": "bearish",
-    "tx_count": 870,
-    "stale": false
-   },
-   {
-    "name": "1Feex（休眠クジラ）",
-    "role": "holder",
-    "address": "1FeexV6bAHb8ybZjqQMjJrcCrHGW9sb6uF",
-    "note": "約8万BTCを長期保有する休眠アドレス",
-    "balance_btc": 80249.19,
-    "diff_btc": -34.7,
-    "signal": "bearish",
-    "tx_count": 12,
-    "stale": false
-   },
-   {
-    "name": "1LdRcd（古参大口）",
-    "role": "holder",
-    "address": "1LdRcdxfbSnmCYYNdeYpUnztiYzVfBEQeC",
-    "note": "古参の大口保有アドレス",
-    "balance_btc": 25083.93,
-    "diff_btc": 37.86,
-    "signal": "bullish",
-    "tx_count": 41,
-    "stale": false
-   }
-  ],
-  "analysis": {
-   "verdict_label": "中立・様子見ムード",
-   "verdict_tone": "neutral",
-   "sentiment_score": 48,
-   "score_components": {
-    "whale_impact_points": 2.13,
-    "price_momentum_points": -4.45
-   },
-   "bullish_btc_impact": 16.86,
-   "exchange_netflow_btc": -13.7,
-   "holder_netflow_btc": 3.16,
-   "total_moved_btc": 242.36,
-   "bullish_votes": 3,
-   "bearish_votes": 2,
-   "price_momentum_7d": -3.89,
-   "avg_fee_7d": 17.1,
-   "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
-   "action_tip": "ネットワーク正常：手数料は平均並みの 14 sat/vB で安定稼働中。",
-   "action_tip_tone": "neutral",
-   "score_prev": 71,
-   "score_delta": -23,
-   "details": [
-    "監視クジラ全体の総移動ボリューム: 242.4 BTC",
-    "取引所ネットフロー: -13.7 BTC（プラス＝流入＝売り圧力）",
-    "次回難易度調整の予想変動率: -1.17%"
-   ]
-  },
-  "news": []
- },
- {
   "date": "2026-09-14",
   "updated_at": "2026-09-14 09:31 JST",
   "updated_at_iso": "2026-09-14T09:31:00+09:00",
@@ -10862,6 +10750,184 @@
     "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
     "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Sat, 12 Dec 2026 09:13:00 +0000"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "updated_at": "2026-12-13 20:55 JST",
+  "updated_at_iso": "2026-12-13T20:55:19+09:00",
+  "generated_at_unix": 1797162919,
+  "fastest_fee": 2,
+  "half_hour_fee": 1,
+  "hour_fee": 1,
+  "economy_fee": 1,
+  "minimum_fee": 1,
+  "mempool_tx_count": 90250,
+  "mempool_vsize_mb": 35.05,
+  "mempool_total_fee_btc": 0.057,
+  "difficulty_change_est": 1.571,
+  "difficulty_remaining_blocks": 1821,
+  "difficulty_retarget_at": "2026-12-26",
+  "block_height": 979971,
+  "source": "coingecko",
+  "btc_usd": 47677.0,
+  "btc_jpy": 7694331.0,
+  "btc_change_24h": -0.01,
+  "eth_usd": 1474.71,
+  "sol_usd": 57.5,
+  "usdjpy": 161.38,
+  "bullish_btc_impact": 0.0,
+  "sentiment_score": 58,
+  "whales": [
+   {
+    "name": "Bitfinex Cold",
+    "role": "exchange",
+    "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+    "note": "ビットフィネックスのコールドウォレットとして知られるアドレス",
+    "balance_btc": 0.0397,
+    "stale": false,
+    "tx_count": 5614,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "Binance Cold",
+    "role": "exchange",
+    "address": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
+    "note": "バイナンスのコールドウォレットとして知られるアドレス",
+    "balance_btc": 157010.0834,
+    "stale": false,
+    "tx_count": 358,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "Binance Cold 2",
+    "role": "exchange",
+    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
+    "note": "バイナンス系のコールドウォレット",
+    "balance_btc": 0.0,
+    "stale": false,
+    "tx_count": 738,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "1Feex（休眠クジラ）",
+    "role": "holder",
+    "address": "1FeexV6bAHb8ybZjqQMjJrcCrHGW9sb6uF",
+    "note": "約8万BTCを長期保有する休眠アドレス",
+    "balance_btc": 79957.2687,
+    "stale": false,
+    "tx_count": 699,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "1LdRcd（古参大口）",
+    "role": "holder",
+    "address": "1LdRcdxfbSnmCYYNdeYpUnztiYzVfBEQeC",
+    "note": "古参の大口保有アドレス",
+    "balance_btc": 53880.0667,
+    "stale": false,
+    "tx_count": 270,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   }
+  ],
+  "analysis": {
+   "verdict_label": "中立・様子見ムード",
+   "verdict_tone": "neutral",
+   "sentiment_score": 58,
+   "score_components": {
+    "whale_impact_points": 0.0,
+    "price_momentum_points": 8.29
+   },
+   "bullish_btc_impact": 0.0,
+   "exchange_netflow_btc": 0.0,
+   "holder_netflow_btc": 0.0,
+   "total_moved_btc": 0.0,
+   "bullish_votes": 0,
+   "bearish_votes": 0,
+   "price_momentum_7d": 8.49,
+   "avg_fee_7d": 2.9,
+   "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
+   "action_tip": "送金チャンス：手数料が 2 sat/vB と割安です。ウォレット移動に最適。",
+   "action_tip_tone": "good",
+   "details": [
+    "監視クジラ全体の総移動ボリューム: 0.0 BTC",
+    "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
+    "次回難易度調整の予想変動率: +1.57%"
+   ],
+   "score_prev": 57,
+   "score_delta": 1
+  },
+  "news": [
+   {
+    "source": "CoinDesk",
+    "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+    "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+    "published": "Sat, 12 Dec 2026 18:55:27 +0000"
+   },
+   {
+    "source": "Cointelegraph",
+    "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+    "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Sun, 13 Dec 2026 10:11:00 +0000"
+   },
+   {
+    "source": "Bitcoin Magazine",
+    "title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
+    "url": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
+    "published": "Sat, 12 Dec 2026 15:00:16 +0000"
+   },
+   {
+    "source": "Decrypt",
+    "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+    "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+    "published": "Sat, 12 Dec 2026 15:01:03 +0000"
+   },
+   {
+    "source": "CoinDesk",
+    "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+    "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+    "published": "Sat, 12 Dec 2026 17:43:48 +0000"
+   },
+   {
+    "source": "Cointelegraph",
+    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+    "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Sun, 13 Dec 2026 07:07:00 +0000"
+   },
+   {
+    "source": "Bitcoin Magazine",
+    "title": "Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake",
+    "url": "https://bitcoinmagazine.com/videos/keith-mccullough-the-mother-of-all-bubbles-meets-a-fed-policy-mistake",
+    "published": "Fri, 11 Dec 2026 21:19:38 +0000"
+   },
+   {
+    "source": "Decrypt",
+    "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+    "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+    "published": "Fri, 11 Dec 2026 15:03:37 +0000"
+   },
+   {
+    "source": "CoinDesk",
+    "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+    "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+    "published": "Sat, 12 Dec 2026 17:16:39 +0000"
+   },
+   {
+    "source": "Cointelegraph",
+    "title": "Here’s what happened in crypto today",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Sat, 12 Dec 2026 13:19:00 +0000"
    }
   ]
  }
