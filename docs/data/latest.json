@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-13",
-  "updated_at": "2026-12-13 20:55 JST",
-  "updated_at_iso": "2026-12-13T20:55:19+09:00",
-  "generated_at_unix": 1797162919,
-  "fastest_fee": 2,
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14 21:43 JST",
+  "updated_at_iso": "2026-12-14T21:43:34+09:00",
+  "generated_at_unix": 1797252214,
+  "fastest_fee": 3,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 90250,
-  "mempool_vsize_mb": 35.05,
-  "mempool_total_fee_btc": 0.057,
-  "difficulty_change_est": 1.571,
-  "difficulty_remaining_blocks": 1821,
-  "difficulty_retarget_at": "2026-12-26",
-  "block_height": 979971,
+  "mempool_tx_count": 86141,
+  "mempool_vsize_mb": 34.03,
+  "mempool_total_fee_btc": 0.074,
+  "difficulty_change_est": 5.249,
+  "difficulty_remaining_blocks": 1657,
+  "difficulty_retarget_at": "2026-12-25",
+  "block_height": 980134,
   "source": "coingecko",
-  "btc_usd": 47677.0,
-  "btc_jpy": 7694331.0,
-  "btc_change_24h": -0.01,
-  "eth_usd": 1474.71,
-  "sol_usd": 57.5,
-  "usdjpy": 161.38,
+  "btc_usd": 46793.0,
+  "btc_jpy": 7575918.0,
+  "btc_change_24h": -1.95,
+  "eth_usd": 1450.08,
+  "sol_usd": 57.15,
+  "usdjpy": 161.9,
   "bullish_btc_impact": 0.0,
-  "sentiment_score": 58,
+  "sentiment_score": 47,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -89,10 +89,10 @@
   "analysis": {
     "verdict_label": "中立・様子見ムード",
     "verdict_tone": "neutral",
-    "sentiment_score": 58,
+    "sentiment_score": 47,
     "score_components": {
       "whale_impact_points": 0.0,
-      "price_momentum_points": 8.29
+      "price_momentum_points": -3.38
     },
     "bullish_btc_impact": 0.0,
     "exchange_netflow_btc": 0.0,
@@ -100,31 +100,55 @@
     "total_moved_btc": 0.0,
     "bullish_votes": 0,
     "bearish_votes": 0,
-    "price_momentum_7d": 8.49,
-    "avg_fee_7d": 2.9,
+    "price_momentum_7d": -2.9,
+    "avg_fee_7d": 2.7,
     "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
-    "action_tip": "送金チャンス：手数料が 2 sat/vB と割安です。ウォレット移動に最適。",
+    "action_tip": "送金チャンス：手数料が 3 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
       "監視クジラ全体の総移動ボリューム: 0.0 BTC",
       "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: +1.57%"
+      "次回難易度調整の予想変動率: +5.25%"
     ],
-    "score_prev": 57,
-    "score_delta": 1
+    "score_prev": 58,
+    "score_delta": -11
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-      "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-      "published": "Sat, 12 Dec 2026 18:55:27 +0000"
+      "title": "The bond market is trying to tell us something. Risk assets may not like it",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
+      "published": "Mon, 14 Dec 2026 12:15:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-      "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 13 Dec 2026 10:11:00 +0000"
+      "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
+      "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 14 Dec 2026 11:49:54 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good”",
+      "url": "https://bitcoinmagazine.com/videos/cynthia-lummis-parting-warning-to-bitcoiners-the-governments-going-to-be-up-to-no-good",
+      "published": "Sun, 13 Dec 2026 15:00:04 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
+      "url": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
+      "published": "Mon, 14 Dec 2026 12:20:45 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
+      "url": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
+      "published": "Mon, 14 Dec 2026 12:14:44 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
+      "url": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 14 Dec 2026 10:50:07 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -134,45 +158,21 @@
     },
     {
       "source": "Decrypt",
-      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
-      "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
-      "published": "Sat, 12 Dec 2026 15:01:03 +0000"
+      "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+      "url": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
+      "published": "Mon, 14 Dec 2026 11:28:37 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-      "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
-      "published": "Sat, 12 Dec 2026 17:43:48 +0000"
+      "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
+      "url": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
+      "published": "Mon, 14 Dec 2026 10:54:44 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-      "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 13 Dec 2026 07:07:00 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake",
-      "url": "https://bitcoinmagazine.com/videos/keith-mccullough-the-mother-of-all-bubbles-meets-a-fed-policy-mistake",
-      "published": "Fri, 11 Dec 2026 21:19:38 +0000"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-      "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-      "published": "Fri, 11 Dec 2026 15:03:37 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-      "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
-      "published": "Sat, 12 Dec 2026 17:16:39 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 12 Dec 2026 13:19:00 +0000"
+      "title": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
+      "url": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 14 Dec 2026 10:25:49 +0000"
     }
   ]
 }
