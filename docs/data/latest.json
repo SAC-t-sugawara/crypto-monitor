@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-14",
-  "updated_at": "2026-12-14 21:43 JST",
-  "updated_at_iso": "2026-12-14T21:43:34+09:00",
-  "generated_at_unix": 1797252214,
-  "fastest_fee": 3,
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16 03:35 JST",
+  "updated_at_iso": "2026-12-16T03:35:01+09:00",
+  "generated_at_unix": 1797359701,
+  "fastest_fee": 1,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 86141,
-  "mempool_vsize_mb": 34.03,
-  "mempool_total_fee_btc": 0.074,
-  "difficulty_change_est": 5.249,
-  "difficulty_remaining_blocks": 1657,
+  "mempool_tx_count": 85067,
+  "mempool_vsize_mb": 35.39,
+  "mempool_total_fee_btc": 0.046,
+  "difficulty_change_est": 7.035,
+  "difficulty_remaining_blocks": 1482,
   "difficulty_retarget_at": "2026-12-25",
-  "block_height": 980134,
+  "block_height": 980310,
   "source": "coingecko",
-  "btc_usd": 46793.0,
-  "btc_jpy": 7575918.0,
-  "btc_change_24h": -1.95,
-  "eth_usd": 1450.08,
-  "sol_usd": 57.15,
-  "usdjpy": 161.9,
+  "btc_usd": 45355.0,
+  "btc_jpy": 7335172.0,
+  "btc_change_24h": -2.79,
+  "eth_usd": 1403.57,
+  "sol_usd": 55.89,
+  "usdjpy": 161.73,
   "bullish_btc_impact": 0.0,
-  "sentiment_score": 47,
+  "sentiment_score": 44,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -89,10 +89,10 @@
   "analysis": {
     "verdict_label": "中立・様子見ムード",
     "verdict_tone": "neutral",
-    "sentiment_score": 47,
+    "sentiment_score": 44,
     "score_components": {
       "whale_impact_points": 0.0,
-      "price_momentum_points": -3.38
+      "price_momentum_points": -6.27
     },
     "bullish_btc_impact": 0.0,
     "exchange_netflow_btc": 0.0,
@@ -100,79 +100,79 @@
     "total_moved_btc": 0.0,
     "bullish_votes": 0,
     "bearish_votes": 0,
-    "price_momentum_7d": -2.9,
-    "avg_fee_7d": 2.7,
+    "price_momentum_7d": -5.8,
+    "avg_fee_7d": 2.9,
     "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
-    "action_tip": "送金チャンス：手数料が 3 sat/vB と割安です。ウォレット移動に最適。",
+    "action_tip": "送金チャンス：手数料が 1 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
       "監視クジラ全体の総移動ボリューム: 0.0 BTC",
       "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: +5.25%"
+      "次回難易度調整の予想変動率: +7.04%"
     ],
-    "score_prev": 58,
-    "score_delta": -11
+    "score_prev": 47,
+    "score_delta": -3
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "The bond market is trying to tell us something. Risk assets may not like it",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
-      "published": "Mon, 14 Dec 2026 12:15:00 +0000"
+      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+      "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
+      "published": "Tue, 15 Dec 2026 17:43:48 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
-      "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 14 Dec 2026 11:49:54 +0000"
+      "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+      "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 18:19:39 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good”",
-      "url": "https://bitcoinmagazine.com/videos/cynthia-lummis-parting-warning-to-bitcoiners-the-governments-going-to-be-up-to-no-good",
-      "published": "Sun, 13 Dec 2026 15:00:04 +0000"
+      "title": "Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS",
+      "url": "https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins",
+      "published": "Tue, 15 Dec 2026 17:36:07 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
-      "url": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
-      "published": "Mon, 14 Dec 2026 12:20:45 +0000"
+      "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+      "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+      "published": "Tue, 15 Dec 2026 18:16:03 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
-      "url": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
-      "published": "Mon, 14 Dec 2026 12:14:44 +0000"
+      "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
+      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
+      "published": "Tue, 15 Dec 2026 17:35:46 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
-      "url": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 14 Dec 2026 10:50:07 +0000"
+      "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+      "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 18:03:32 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
-      "url": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
-      "published": "Sat, 12 Dec 2026 15:00:16 +0000"
+      "title": "Strategy (MSTR) Admits It Over-Issued STRC Preferred Stock as Buybacks Top $2.6 Billion",
+      "url": "https://bitcoinmagazine.com/news/strategy-mstr-admits-it-over-issued-strc",
+      "published": "Tue, 15 Dec 2026 16:30:00 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-      "url": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
-      "published": "Mon, 14 Dec 2026 11:28:37 +0000"
+      "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+      "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+      "published": "Tue, 15 Dec 2026 17:29:27 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
-      "url": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
-      "published": "Mon, 14 Dec 2026 10:54:44 +0000"
+      "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
+      "url": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
+      "published": "Tue, 15 Dec 2026 17:03:53 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
-      "url": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 14 Dec 2026 10:25:49 +0000"
+      "title": "Google Cloud shuts down blockchain node services amid institutional push",
+      "url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 17:38:26 +0000"
     }
   ]
 }
