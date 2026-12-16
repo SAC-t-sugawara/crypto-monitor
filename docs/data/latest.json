@@ -1,29 +1,29 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16 03:35 JST",
-  "updated_at_iso": "2026-12-16T03:35:01+09:00",
-  "generated_at_unix": 1797359701,
-  "fastest_fee": 1,
+  "updated_at": "2026-12-16 20:09 JST",
+  "updated_at_iso": "2026-12-16T20:09:41+09:00",
+  "generated_at_unix": 1797419381,
+  "fastest_fee": 2,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 85067,
-  "mempool_vsize_mb": 35.39,
-  "mempool_total_fee_btc": 0.046,
-  "difficulty_change_est": 7.035,
-  "difficulty_remaining_blocks": 1482,
-  "difficulty_retarget_at": "2026-12-25",
-  "block_height": 980310,
+  "mempool_tx_count": 95745,
+  "mempool_vsize_mb": 39.14,
+  "mempool_total_fee_btc": 0.069,
+  "difficulty_change_est": 3.787,
+  "difficulty_remaining_blocks": 1395,
+  "difficulty_retarget_at": "2026-12-26",
+  "block_height": 980397,
   "source": "coingecko",
-  "btc_usd": 45355.0,
-  "btc_jpy": 7335172.0,
-  "btc_change_24h": -2.79,
-  "eth_usd": 1403.57,
-  "sol_usd": 55.89,
-  "usdjpy": 161.73,
+  "btc_usd": 43743.0,
+  "btc_jpy": 7091183.0,
+  "btc_change_24h": -3.67,
+  "eth_usd": 1366.69,
+  "sol_usd": 55.32,
+  "usdjpy": 162.11,
   "bullish_btc_impact": 0.0,
-  "sentiment_score": 44,
+  "sentiment_score": 41,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -89,10 +89,10 @@
   "analysis": {
     "verdict_label": "中立・様子見ムード",
     "verdict_tone": "neutral",
-    "sentiment_score": 44,
+    "sentiment_score": 41,
     "score_components": {
       "whale_impact_points": 0.0,
-      "price_momentum_points": -6.27
+      "price_momentum_points": -8.68
     },
     "bullish_btc_impact": 0.0,
     "exchange_netflow_btc": 0.0,
@@ -100,79 +100,79 @@
     "total_moved_btc": 0.0,
     "bullish_votes": 0,
     "bearish_votes": 0,
-    "price_momentum_7d": -5.8,
+    "price_momentum_7d": -9.15,
     "avg_fee_7d": 2.9,
     "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
-    "action_tip": "送金チャンス：手数料が 1 sat/vB と割安です。ウォレット移動に最適。",
+    "action_tip": "送金チャンス：手数料が 2 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
       "監視クジラ全体の総移動ボリューム: 0.0 BTC",
       "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: +7.04%"
+      "次回難易度調整の予想変動率: +3.79%"
     ],
     "score_prev": 47,
-    "score_delta": -3
+    "score_delta": -6
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-      "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-      "published": "Tue, 15 Dec 2026 17:43:48 +0000"
+      "title": "China's 10-year yield hits record low, and Bank of America flags recession risk",
+      "url": "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk",
+      "published": "Wed, 16 Dec 2026 11:05:11 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
-      "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 15 Dec 2026 18:19:39 +0000"
+      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+      "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 16 Dec 2026 10:26:07 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS",
-      "url": "https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins",
-      "published": "Tue, 15 Dec 2026 17:36:07 +0000"
+      "title": "Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe",
+      "url": "https://bitcoinmagazine.com/videos/yale-cryptographer-reveals-new-method-to-make-your-bitcoin-quantum-safe",
+      "published": "Tue, 15 Dec 2026 23:00:52 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
-      "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
-      "published": "Tue, 15 Dec 2026 18:16:03 +0000"
+      "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+      "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+      "published": "Tue, 15 Dec 2026 22:32:00 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
-      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
-      "published": "Tue, 15 Dec 2026 17:35:46 +0000"
+      "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
+      "url": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide",
+      "published": "Wed, 16 Dec 2026 10:45:46 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
-      "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 15 Dec 2026 18:03:32 +0000"
+      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+      "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 16 Dec 2026 10:05:34 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Strategy (MSTR) Admits It Over-Issued STRC Preferred Stock as Buybacks Top $2.6 Billion",
-      "url": "https://bitcoinmagazine.com/news/strategy-mstr-admits-it-over-issued-strc",
-      "published": "Tue, 15 Dec 2026 16:30:00 +0000"
+      "title": "StoneX’s Mark Palmer: MSTR $435 BUY Rating Intact — Sees “Significant Rebound” in 2027",
+      "url": "https://bitcoinmagazine.com/videos/stonexs-mark-palmer-mstr-435-buy-rating-intact-sees-significant-rebound-in-2027",
+      "published": "Tue, 15 Dec 2026 21:00:14 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-      "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
-      "published": "Tue, 15 Dec 2026 17:29:27 +0000"
+      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+      "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+      "published": "Tue, 15 Dec 2026 20:46:03 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
-      "url": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
-      "published": "Tue, 15 Dec 2026 17:03:53 +0000"
+      "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
+      "url": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
+      "published": "Wed, 16 Dec 2026 03:20:01 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Google Cloud shuts down blockchain node services amid institutional push",
-      "url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 15 Dec 2026 17:38:26 +0000"
+      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+      "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 16 Dec 2026 08:43:09 +0000"
     }
   ]
 }
