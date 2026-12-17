@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-16",
-  "updated_at": "2026-12-16 20:09 JST",
-  "updated_at_iso": "2026-12-16T20:09:41+09:00",
-  "generated_at_unix": 1797419381,
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17 13:50 JST",
+  "updated_at_iso": "2026-12-17T13:50:27+09:00",
+  "generated_at_unix": 1797483027,
   "fastest_fee": 2,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 95745,
-  "mempool_vsize_mb": 39.14,
-  "mempool_total_fee_btc": 0.069,
-  "difficulty_change_est": 3.787,
-  "difficulty_remaining_blocks": 1395,
+  "mempool_tx_count": 108306,
+  "mempool_vsize_mb": 39.17,
+  "mempool_total_fee_btc": 0.068,
+  "difficulty_change_est": 4.908,
+  "difficulty_remaining_blocks": 1277,
   "difficulty_retarget_at": "2026-12-26",
-  "block_height": 980397,
+  "block_height": 980515,
   "source": "coingecko",
-  "btc_usd": 43743.0,
-  "btc_jpy": 7091183.0,
-  "btc_change_24h": -3.67,
-  "eth_usd": 1366.69,
-  "sol_usd": 55.32,
-  "usdjpy": 162.11,
+  "btc_usd": 45020.0,
+  "btc_jpy": 7297861.0,
+  "btc_change_24h": 0.19,
+  "eth_usd": 1396.73,
+  "sol_usd": 55.52,
+  "usdjpy": 162.1,
   "bullish_btc_impact": 0.0,
-  "sentiment_score": 41,
+  "sentiment_score": 43,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -89,10 +89,10 @@
   "analysis": {
     "verdict_label": "中立・様子見ムード",
     "verdict_tone": "neutral",
-    "sentiment_score": 41,
+    "sentiment_score": 43,
     "score_components": {
       "whale_impact_points": 0.0,
-      "price_momentum_points": -8.68
+      "price_momentum_points": -7.27
     },
     "bullish_btc_impact": 0.0,
     "exchange_netflow_btc": 0.0,
@@ -100,7 +100,7 @@
     "total_moved_btc": 0.0,
     "bullish_votes": 0,
     "bearish_votes": 0,
-    "price_momentum_7d": -9.15,
+    "price_momentum_7d": -7.02,
     "avg_fee_7d": 2.9,
     "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
     "action_tip": "送金チャンス：手数料が 2 sat/vB と割安です。ウォレット移動に最適。",
@@ -108,71 +108,71 @@
     "details": [
       "監視クジラ全体の総移動ボリューム: 0.0 BTC",
       "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: +3.79%"
+      "次回難易度調整の予想変動率: +4.91%"
     ],
-    "score_prev": 47,
-    "score_delta": -6
+    "score_prev": 41,
+    "score_delta": 2
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "China's 10-year yield hits record low, and Bank of America flags recession risk",
-      "url": "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk",
-      "published": "Wed, 16 Dec 2026 11:05:11 +0000"
+      "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
+      "url": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
+      "published": "Wed, 16 Dec 2026 21:13:58 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-      "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 16 Dec 2026 10:26:07 +0000"
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 17 Dec 2026 00:44:15 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe",
-      "url": "https://bitcoinmagazine.com/videos/yale-cryptographer-reveals-new-method-to-make-your-bitcoin-quantum-safe",
-      "published": "Tue, 15 Dec 2026 23:00:52 +0000"
+      "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
+      "url": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
+      "published": "Wed, 16 Dec 2026 21:30:12 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-      "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
-      "published": "Tue, 15 Dec 2026 22:32:00 +0000"
+      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+      "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+      "published": "Wed, 16 Dec 2026 22:15:02 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
-      "url": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide",
-      "published": "Wed, 16 Dec 2026 10:45:46 +0000"
+      "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
+      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
+      "published": "Wed, 16 Dec 2026 18:50:08 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-      "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 16 Dec 2026 10:05:34 +0000"
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 16 Dec 2026 23:54:23 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "StoneX’s Mark Palmer: MSTR $435 BUY Rating Intact — Sees “Significant Rebound” in 2027",
-      "url": "https://bitcoinmagazine.com/videos/stonexs-mark-palmer-mstr-435-buy-rating-intact-sees-significant-rebound-in-2027",
-      "published": "Tue, 15 Dec 2026 21:00:14 +0000"
+      "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
+      "url": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
+      "published": "Wed, 16 Dec 2026 21:00:20 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
-      "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
-      "published": "Tue, 15 Dec 2026 20:46:03 +0000"
+      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+      "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+      "published": "Wed, 16 Dec 2026 20:36:03 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
-      "url": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
-      "published": "Wed, 16 Dec 2026 03:20:01 +0000"
+      "title": "For the first time in three years, bitcoin is falling harder than other coins",
+      "url": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
+      "published": "Wed, 16 Dec 2026 18:22:25 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-      "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 16 Dec 2026 08:43:09 +0000"
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 16 Dec 2026 22:18:37 +0000"
     }
   ]
 }
