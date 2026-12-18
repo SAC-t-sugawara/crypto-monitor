@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-17",
-  "updated_at": "2026-12-17 13:50 JST",
-  "updated_at_iso": "2026-12-17T13:50:27+09:00",
-  "generated_at_unix": 1797483027,
-  "fastest_fee": 2,
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18 13:09 JST",
+  "updated_at_iso": "2026-12-18T13:09:26+09:00",
+  "generated_at_unix": 1797566966,
+  "fastest_fee": 3,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 108306,
-  "mempool_vsize_mb": 39.17,
-  "mempool_total_fee_btc": 0.068,
-  "difficulty_change_est": 4.908,
-  "difficulty_remaining_blocks": 1277,
+  "mempool_tx_count": 110876,
+  "mempool_vsize_mb": 41.94,
+  "mempool_total_fee_btc": 0.094,
+  "difficulty_change_est": 0.559,
+  "difficulty_remaining_blocks": 1167,
   "difficulty_retarget_at": "2026-12-26",
-  "block_height": 980515,
+  "block_height": 980625,
   "source": "coingecko",
-  "btc_usd": 45020.0,
-  "btc_jpy": 7297861.0,
-  "btc_change_24h": 0.19,
-  "eth_usd": 1396.73,
-  "sol_usd": 55.52,
-  "usdjpy": 162.1,
+  "btc_usd": 44755.0,
+  "btc_jpy": 7210004.0,
+  "btc_change_24h": -0.76,
+  "eth_usd": 1427.44,
+  "sol_usd": 55.55,
+  "usdjpy": 161.1,
   "bullish_btc_impact": 0.0,
-  "sentiment_score": 43,
+  "sentiment_score": 45,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -32,7 +32,7 @@
       "note": "ビットフィネックスのコールドウォレットとして知られるアドレス",
       "balance_btc": 0.0397,
       "stale": false,
-      "tx_count": 5614,
+      "tx_count": 5615,
       "last_seen": null,
       "diff_btc": 0.0,
       "signal": "flat"
@@ -89,10 +89,10 @@
   "analysis": {
     "verdict_label": "中立・様子見ムード",
     "verdict_tone": "neutral",
-    "sentiment_score": 43,
+    "sentiment_score": 45,
     "score_components": {
       "whale_impact_points": 0.0,
-      "price_momentum_points": -7.27
+      "price_momentum_points": -4.56
     },
     "bullish_btc_impact": 0.0,
     "exchange_netflow_btc": 0.0,
@@ -100,79 +100,79 @@
     "total_moved_btc": 0.0,
     "bullish_votes": 0,
     "bearish_votes": 0,
-    "price_momentum_7d": -7.02,
-    "avg_fee_7d": 2.9,
+    "price_momentum_7d": -4.0,
+    "avg_fee_7d": 2.7,
     "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
-    "action_tip": "送金チャンス：手数料が 2 sat/vB と割安です。ウォレット移動に最適。",
+    "action_tip": "送金チャンス：手数料が 3 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
       "監視クジラ全体の総移動ボリューム: 0.0 BTC",
       "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: +4.91%"
+      "次回難易度調整の予想変動率: +0.56%"
     ],
-    "score_prev": 41,
+    "score_prev": 43,
     "score_delta": 2
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
-      "url": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
-      "published": "Wed, 16 Dec 2026 21:13:58 +0000"
+      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+      "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+      "published": "Thu, 17 Dec 2026 21:47:02 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "SEC staff says certain DeFi lending activities don’t require registration",
-      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 17 Dec 2026 00:44:15 +0000"
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 18 Dec 2026 01:45:14 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
-      "url": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
-      "published": "Wed, 16 Dec 2026 21:30:12 +0000"
+      "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+      "url": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
+      "published": "Thu, 17 Dec 2026 22:27:14 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-      "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
-      "published": "Wed, 16 Dec 2026 22:15:02 +0000"
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+      "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "published": "Thu, 17 Dec 2026 22:59:41 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
-      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
-      "published": "Wed, 16 Dec 2026 18:50:08 +0000"
+      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+      "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+      "published": "Thu, 17 Dec 2026 20:44:33 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Robinhood joins crypto firms seeking US national bank charters",
-      "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 16 Dec 2026 23:54:23 +0000"
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 18 Dec 2026 00:18:02 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
-      "url": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
-      "published": "Wed, 16 Dec 2026 21:00:20 +0000"
+      "title": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027",
+      "url": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
+      "published": "Thu, 17 Dec 2026 20:35:38 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-      "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-      "published": "Wed, 16 Dec 2026 20:36:03 +0000"
+      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+      "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+      "published": "Thu, 17 Dec 2026 22:41:13 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "For the first time in three years, bitcoin is falling harder than other coins",
-      "url": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
-      "published": "Wed, 16 Dec 2026 18:22:25 +0000"
+      "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+      "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+      "published": "Thu, 17 Dec 2026 18:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 16 Dec 2026 22:18:37 +0000"
+      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+      "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 17 Dec 2026 22:02:28 +0000"
     }
   ]
 }
