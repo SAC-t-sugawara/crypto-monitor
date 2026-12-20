@@ -1,117 +1,5 @@
 [
  {
-  "date": "2026-09-19",
-  "updated_at": "2026-09-19 09:35 JST",
-  "updated_at_iso": "2026-09-19T09:35:00+09:00",
-  "generated_at_unix": 1789778100,
-  "fastest_fee": 18,
-  "half_hour_fee": 17,
-  "hour_fee": 16,
-  "economy_fee": 8,
-  "minimum_fee": 1,
-  "mempool_tx_count": 28185,
-  "mempool_vsize_mb": 10.94,
-  "mempool_total_fee_btc": 0.046,
-  "difficulty_change_est": 3.123,
-  "difficulty_remaining_blocks": 1470,
-  "difficulty_retarget_at": "2026-09-22",
-  "block_height": 927548,
-  "source": "coingecko",
-  "btc_usd": 88897.31,
-  "btc_jpy": 13547950.0,
-  "btc_change_24h": 0.75,
-  "eth_usd": 2978.06,
-  "sol_usd": 176.02,
-  "usdjpy": 152.4,
-  "bullish_btc_impact": 4.92,
-  "sentiment_score": 51,
-  "whales": [
-   {
-    "name": "Bitfinex Cold",
-    "role": "exchange",
-    "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
-    "note": "ビットフィネックスのコールドウォレットとして知られるアドレス",
-    "balance_btc": 168839.16,
-    "diff_btc": 42.91,
-    "signal": "bearish",
-    "tx_count": 415,
-    "stale": false
-   },
-   {
-    "name": "Binance Cold",
-    "role": "exchange",
-    "address": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
-    "note": "バイナンスのコールドウォレットとして知られるアドレス",
-    "balance_btc": 94076.08,
-    "diff_btc": 3.2,
-    "signal": "bearish",
-    "tx_count": 1207,
-    "stale": false
-   },
-   {
-    "name": "Binance Cold 2",
-    "role": "exchange",
-    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
-    "note": "バイナンス系のコールドウォレット",
-    "balance_btc": 41206.71,
-    "diff_btc": -20.79,
-    "signal": "bullish",
-    "tx_count": 869,
-    "stale": false
-   },
-   {
-    "name": "1Feex（休眠クジラ）",
-    "role": "holder",
-    "address": "1FeexV6bAHb8ybZjqQMjJrcCrHGW9sb6uF",
-    "note": "約8万BTCを長期保有する休眠アドレス",
-    "balance_btc": 80339.53,
-    "diff_btc": 20.73,
-    "signal": "bullish",
-    "tx_count": 11,
-    "stale": false
-   },
-   {
-    "name": "1LdRcd（古参大口）",
-    "role": "holder",
-    "address": "1LdRcdxfbSnmCYYNdeYpUnztiYzVfBEQeC",
-    "note": "古参の大口保有アドレス",
-    "balance_btc": 24999.07,
-    "diff_btc": 9.51,
-    "signal": "bullish",
-    "tx_count": 40,
-    "stale": false
-   }
-  ],
-  "analysis": {
-   "verdict_label": "中立・様子見ムード",
-   "verdict_tone": "neutral",
-   "sentiment_score": 51,
-   "score_components": {
-    "whale_impact_points": 0.62,
-    "price_momentum_points": 0.04
-   },
-   "bullish_btc_impact": 4.92,
-   "exchange_netflow_btc": 25.32,
-   "holder_netflow_btc": 30.24,
-   "total_moved_btc": 97.14,
-   "bullish_votes": 3,
-   "bearish_votes": 2,
-   "price_momentum_7d": 0.03,
-   "avg_fee_7d": 19.4,
-   "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
-   "action_tip": "ネットワーク正常：手数料は平均並みの 18 sat/vB で安定稼働中。",
-   "action_tip_tone": "neutral",
-   "score_prev": 58,
-   "score_delta": -7,
-   "details": [
-    "監視クジラ全体の総移動ボリューム: 97.1 BTC",
-    "取引所ネットフロー: +25.3 BTC（プラス＝流入＝売り圧力）",
-    "次回難易度調整の予想変動率: +3.12%"
-   ]
-  },
-  "news": []
- },
- {
   "date": "2026-09-20",
   "updated_at": "2026-09-20 09:23 JST",
   "updated_at_iso": "2026-09-20T09:23:00+09:00",
@@ -11252,6 +11140,184 @@
     "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
     "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
     "published": "Fri, 18 Dec 2026 19:02:37 +0000"
+   },
+   {
+    "source": "Cointelegraph",
+    "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+    "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 18 Dec 2026 21:31:21 +0000"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20 12:51 JST",
+  "updated_at_iso": "2026-12-20T12:51:26+09:00",
+  "generated_at_unix": 1797738686,
+  "fastest_fee": 2,
+  "half_hour_fee": 1,
+  "hour_fee": 1,
+  "economy_fee": 1,
+  "minimum_fee": 1,
+  "mempool_tx_count": 115213,
+  "mempool_vsize_mb": 41.26,
+  "mempool_total_fee_btc": 0.083,
+  "difficulty_change_est": -3.147,
+  "difficulty_remaining_blocks": 921,
+  "difficulty_retarget_at": "2026-12-27",
+  "block_height": 980871,
+  "source": "coingecko",
+  "btc_usd": 46406.0,
+  "btc_jpy": 7506444.0,
+  "btc_change_24h": -0.99,
+  "eth_usd": 1545.39,
+  "sol_usd": 59.31,
+  "usdjpy": 161.76,
+  "bullish_btc_impact": 0.0,
+  "sentiment_score": 47,
+  "whales": [
+   {
+    "name": "Bitfinex Cold",
+    "role": "exchange",
+    "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+    "note": "ビットフィネックスのコールドウォレットとして知られるアドレス",
+    "balance_btc": 0.0397,
+    "stale": false,
+    "tx_count": 5615,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "Binance Cold",
+    "role": "exchange",
+    "address": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
+    "note": "バイナンスのコールドウォレットとして知られるアドレス",
+    "balance_btc": 157010.0834,
+    "stale": false,
+    "tx_count": 358,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "Binance Cold 2",
+    "role": "exchange",
+    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
+    "note": "バイナンス系のコールドウォレット",
+    "balance_btc": 0.0,
+    "stale": false,
+    "tx_count": 738,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "1Feex（休眠クジラ）",
+    "role": "holder",
+    "address": "1FeexV6bAHb8ybZjqQMjJrcCrHGW9sb6uF",
+    "note": "約8万BTCを長期保有する休眠アドレス",
+    "balance_btc": 79957.2687,
+    "stale": false,
+    "tx_count": 699,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "1LdRcd（古参大口）",
+    "role": "holder",
+    "address": "1LdRcdxfbSnmCYYNdeYpUnztiYzVfBEQeC",
+    "note": "古参の大口保有アドレス",
+    "balance_btc": 53880.0667,
+    "stale": false,
+    "tx_count": 270,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   }
+  ],
+  "analysis": {
+   "verdict_label": "中立・様子見ムード",
+   "verdict_tone": "neutral",
+   "sentiment_score": 47,
+   "score_components": {
+    "whale_impact_points": 0.0,
+    "price_momentum_points": -3.13
+   },
+   "bullish_btc_impact": 0.0,
+   "exchange_netflow_btc": 0.0,
+   "holder_netflow_btc": 0.0,
+   "total_moved_btc": 0.0,
+   "bullish_votes": 0,
+   "bearish_votes": 0,
+   "price_momentum_7d": -2.67,
+   "avg_fee_7d": 2.0,
+   "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
+   "action_tip": "送金チャンス：手数料が 2 sat/vB と割安です。ウォレット移動に最適。",
+   "action_tip_tone": "good",
+   "details": [
+    "監視クジラ全体の総移動ボリューム: 0.0 BTC",
+    "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
+    "次回難易度調整の予想変動率: -3.15%"
+   ],
+   "score_prev": 48,
+   "score_delta": -1
+  },
+  "news": [
+   {
+    "source": "CoinDesk",
+    "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+    "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+    "published": "Sat, 19 Dec 2026 15:00:00 +0000"
+   },
+   {
+    "source": "Cointelegraph",
+    "title": "Binance restricts KuCoin transactions following EU sanctions",
+    "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 18 Dec 2026 22:05:48 +0000"
+   },
+   {
+    "source": "Bitcoin Magazine",
+    "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
+    "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
+    "published": "Sat, 19 Dec 2026 18:30:04 +0000"
+   },
+   {
+    "source": "Decrypt",
+    "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+    "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+    "published": "Sat, 19 Dec 2026 15:01:03 +0000"
+   },
+   {
+    "source": "CoinDesk",
+    "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+    "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+    "published": "Sat, 19 Dec 2026 13:00:00 +0000"
+   },
+   {
+    "source": "Cointelegraph",
+    "title": "Here’s what happened in crypto today",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 18 Dec 2026 21:58:56 +0000"
+   },
+   {
+    "source": "Bitcoin Magazine",
+    "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
+    "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+    "published": "Sat, 19 Dec 2026 16:00:11 +0000"
+   },
+   {
+    "source": "Decrypt",
+    "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+    "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+    "published": "Fri, 18 Dec 2026 21:36:02 +0000"
+   },
+   {
+    "source": "CoinDesk",
+    "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+    "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+    "published": "Sat, 19 Dec 2026 12:39:00 +0000"
    },
    {
     "source": "Cointelegraph",

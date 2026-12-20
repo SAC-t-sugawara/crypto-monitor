@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-19",
-  "updated_at": "2026-12-19 13:03 JST",
-  "updated_at_iso": "2026-12-19T13:03:24+09:00",
-  "generated_at_unix": 1797653004,
-  "fastest_fee": 1,
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20 12:51 JST",
+  "updated_at_iso": "2026-12-20T12:51:26+09:00",
+  "generated_at_unix": 1797738686,
+  "fastest_fee": 2,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 113915,
-  "mempool_vsize_mb": 52.31,
-  "mempool_total_fee_btc": 0.086,
-  "difficulty_change_est": -1.99,
-  "difficulty_remaining_blocks": 1048,
-  "difficulty_retarget_at": "2026-12-26",
-  "block_height": 980744,
+  "mempool_tx_count": 115213,
+  "mempool_vsize_mb": 41.26,
+  "mempool_total_fee_btc": 0.083,
+  "difficulty_change_est": -3.147,
+  "difficulty_remaining_blocks": 921,
+  "difficulty_retarget_at": "2026-12-27",
+  "block_height": 980871,
   "source": "coingecko",
-  "btc_usd": 46934.0,
-  "btc_jpy": 7591864.0,
-  "btc_change_24h": 4.98,
-  "eth_usd": 1556.93,
-  "sol_usd": 59.79,
+  "btc_usd": 46406.0,
+  "btc_jpy": 7506444.0,
+  "btc_change_24h": -0.99,
+  "eth_usd": 1545.39,
+  "sol_usd": 59.31,
   "usdjpy": 161.76,
   "bullish_btc_impact": 0.0,
-  "sentiment_score": 48,
+  "sentiment_score": 47,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -89,10 +89,10 @@
   "analysis": {
     "verdict_label": "中立・様子見ムード",
     "verdict_tone": "neutral",
-    "sentiment_score": 48,
+    "sentiment_score": 47,
     "score_components": {
       "whale_impact_points": 0.0,
-      "price_momentum_points": -2.27
+      "price_momentum_points": -3.13
     },
     "bullish_btc_impact": 0.0,
     "exchange_netflow_btc": 0.0,
@@ -100,25 +100,25 @@
     "total_moved_btc": 0.0,
     "bullish_votes": 0,
     "bearish_votes": 0,
-    "price_momentum_7d": -1.91,
-    "avg_fee_7d": 2.7,
+    "price_momentum_7d": -2.67,
+    "avg_fee_7d": 2.0,
     "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
-    "action_tip": "送金チャンス：手数料が 1 sat/vB と割安です。ウォレット移動に最適。",
+    "action_tip": "送金チャンス：手数料が 2 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
       "監視クジラ全体の総移動ボリューム: 0.0 BTC",
       "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: -1.99%"
+      "次回難易度調整の予想変動率: -3.15%"
     ],
-    "score_prev": 45,
-    "score_delta": 3
+    "score_prev": 48,
+    "score_delta": -1
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-      "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
-      "published": "Fri, 18 Dec 2026 23:42:28 +0000"
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "published": "Sat, 19 Dec 2026 15:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -128,21 +128,21 @@
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Marty Bent: The Real Endgame Behind the AI and Quantum Panic",
-      "url": "https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic",
-      "published": "Fri, 18 Dec 2026 21:00:02 +0000"
+      "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
+      "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
+      "published": "Sat, 19 Dec 2026 18:30:04 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-      "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-      "published": "Fri, 18 Dec 2026 21:36:02 +0000"
+      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "published": "Sat, 19 Dec 2026 15:01:03 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-      "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
-      "published": "Fri, 18 Dec 2026 19:09:13 +0000"
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "published": "Sat, 19 Dec 2026 13:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -152,21 +152,21 @@
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
-      "url": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
-      "published": "Fri, 18 Dec 2026 19:16:12 +0000"
+      "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
+      "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+      "published": "Sat, 19 Dec 2026 16:00:11 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-      "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-      "published": "Fri, 18 Dec 2026 19:36:02 +0000"
+      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+      "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "published": "Fri, 18 Dec 2026 21:36:02 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-      "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-      "published": "Fri, 18 Dec 2026 19:02:37 +0000"
+      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "published": "Sat, 19 Dec 2026 12:39:00 +0000"
     },
     {
       "source": "Cointelegraph",
