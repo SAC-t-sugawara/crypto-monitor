@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-20",
-  "updated_at": "2026-12-20 12:51 JST",
-  "updated_at_iso": "2026-12-20T12:51:26+09:00",
-  "generated_at_unix": 1797738686,
-  "fastest_fee": 2,
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21 13:14 JST",
+  "updated_at_iso": "2026-12-21T13:14:40+09:00",
+  "generated_at_unix": 1797826480,
+  "fastest_fee": 1,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 115213,
-  "mempool_vsize_mb": 41.26,
-  "mempool_total_fee_btc": 0.083,
-  "difficulty_change_est": -3.147,
-  "difficulty_remaining_blocks": 921,
+  "mempool_tx_count": 98782,
+  "mempool_vsize_mb": 37.84,
+  "mempool_total_fee_btc": 0.06,
+  "difficulty_change_est": -2.959,
+  "difficulty_remaining_blocks": 777,
   "difficulty_retarget_at": "2026-12-27",
-  "block_height": 980871,
+  "block_height": 981015,
   "source": "coingecko",
-  "btc_usd": 46406.0,
-  "btc_jpy": 7506444.0,
-  "btc_change_24h": -0.99,
-  "eth_usd": 1545.39,
-  "sol_usd": 59.31,
-  "usdjpy": 161.76,
+  "btc_usd": 45521.0,
+  "btc_jpy": 7362490.0,
+  "btc_change_24h": -1.93,
+  "eth_usd": 1503.87,
+  "sol_usd": 58.96,
+  "usdjpy": 161.74,
   "bullish_btc_impact": 0.0,
   "sentiment_score": 47,
   "whales": [
@@ -92,7 +92,7 @@
     "sentiment_score": 47,
     "score_components": {
       "whale_impact_points": 0.0,
-      "price_momentum_points": -3.13
+      "price_momentum_points": -3.18
     },
     "bullish_btc_impact": 0.0,
     "exchange_netflow_btc": 0.0,
@@ -100,31 +100,31 @@
     "total_moved_btc": 0.0,
     "bullish_votes": 0,
     "bearish_votes": 0,
-    "price_momentum_7d": -2.67,
-    "avg_fee_7d": 2.0,
+    "price_momentum_7d": -2.72,
+    "avg_fee_7d": 2.1,
     "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
-    "action_tip": "送金チャンス：手数料が 2 sat/vB と割安です。ウォレット移動に最適。",
+    "action_tip": "送金チャンス：手数料が 1 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
       "監視クジラ全体の総移動ボリューム: 0.0 BTC",
       "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: -3.15%"
+      "次回難易度調整の予想変動率: -2.96%"
     ],
-    "score_prev": 48,
-    "score_delta": -1
+    "score_prev": 47,
+    "score_delta": 0
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-      "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-      "published": "Sat, 19 Dec 2026 15:00:00 +0000"
+      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+      "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+      "published": "Mon, 21 Dec 2026 00:22:02 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Binance restricts KuCoin transactions following EU sanctions",
-      "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 22:05:48 +0000"
+      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 03:52:03 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -134,21 +134,21 @@
     },
     {
       "source": "Decrypt",
-      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-      "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-      "published": "Sat, 19 Dec 2026 15:01:03 +0000"
+      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+      "published": "Sun, 20 Dec 2026 15:01:04 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-      "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-      "published": "Sat, 19 Dec 2026 13:00:00 +0000"
+      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+      "published": "Sun, 20 Dec 2026 22:21:27 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 21:58:56 +0000"
+      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 01:32:03 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -158,21 +158,21 @@
     },
     {
       "source": "Decrypt",
-      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-      "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-      "published": "Fri, 18 Dec 2026 21:36:02 +0000"
+      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "published": "Sat, 19 Dec 2026 15:01:03 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-      "published": "Sat, 19 Dec 2026 12:39:00 +0000"
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "published": "Sat, 19 Dec 2026 15:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 21:31:21 +0000"
+      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 20 Dec 2026 19:00:00 +0000"
     }
   ]
 }
