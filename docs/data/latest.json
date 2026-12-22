@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-21",
-  "updated_at": "2026-12-21 13:14 JST",
-  "updated_at_iso": "2026-12-21T13:14:40+09:00",
-  "generated_at_unix": 1797826480,
-  "fastest_fee": 1,
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22 14:43 JST",
+  "updated_at_iso": "2026-12-22T14:43:59+09:00",
+  "generated_at_unix": 1797918239,
+  "fastest_fee": 2,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 98782,
-  "mempool_vsize_mb": 37.84,
-  "mempool_total_fee_btc": 0.06,
-  "difficulty_change_est": -2.959,
-  "difficulty_remaining_blocks": 777,
+  "mempool_tx_count": 95715,
+  "mempool_vsize_mb": 39.85,
+  "mempool_total_fee_btc": 0.061,
+  "difficulty_change_est": -4.874,
+  "difficulty_remaining_blocks": 656,
   "difficulty_retarget_at": "2026-12-27",
-  "block_height": 981015,
+  "block_height": 981136,
   "source": "coingecko",
-  "btc_usd": 45521.0,
-  "btc_jpy": 7362490.0,
-  "btc_change_24h": -1.93,
-  "eth_usd": 1503.87,
-  "sol_usd": 58.96,
-  "usdjpy": 161.74,
+  "btc_usd": 44928.0,
+  "btc_jpy": 7259310.0,
+  "btc_change_24h": -1.44,
+  "eth_usd": 1465.85,
+  "sol_usd": 56.99,
+  "usdjpy": 161.58,
   "bullish_btc_impact": 0.0,
-  "sentiment_score": 47,
+  "sentiment_score": 45,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -89,10 +89,10 @@
   "analysis": {
     "verdict_label": "中立・様子見ムード",
     "verdict_tone": "neutral",
-    "sentiment_score": 47,
+    "sentiment_score": 45,
     "score_components": {
       "whale_impact_points": 0.0,
-      "price_momentum_points": -3.18
+      "price_momentum_points": -4.54
     },
     "bullish_btc_impact": 0.0,
     "exchange_netflow_btc": 0.0,
@@ -100,79 +100,79 @@
     "total_moved_btc": 0.0,
     "bullish_votes": 0,
     "bearish_votes": 0,
-    "price_momentum_7d": -2.72,
-    "avg_fee_7d": 2.1,
+    "price_momentum_7d": -3.99,
+    "avg_fee_7d": 2.0,
     "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
-    "action_tip": "送金チャンス：手数料が 1 sat/vB と割安です。ウォレット移動に最適。",
+    "action_tip": "送金チャンス：手数料が 2 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
       "監視クジラ全体の総移動ボリューム: 0.0 BTC",
       "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: -2.96%"
+      "次回難易度調整の予想変動率: -4.87%"
     ],
     "score_prev": 47,
-    "score_delta": 0
+    "score_delta": -2
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
-      "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
-      "published": "Mon, 21 Dec 2026 00:22:02 +0000"
+      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+      "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+      "published": "Tue, 22 Dec 2026 05:28:05 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-      "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 21 Dec 2026 03:52:03 +0000"
+      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 22 Dec 2026 03:36:21 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
-      "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
-      "published": "Sat, 19 Dec 2026 18:30:04 +0000"
+      "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
+      "url": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
+      "published": "Tue, 22 Dec 2026 00:45:45 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-      "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
-      "published": "Sun, 20 Dec 2026 15:01:04 +0000"
+      "title": "Top 10 Best-Performing Crypto Assets of 2026",
+      "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+      "published": "Mon, 21 Dec 2026 19:01:03 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-      "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-      "published": "Sun, 20 Dec 2026 22:21:27 +0000"
+      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+      "published": "Tue, 22 Dec 2026 05:21:53 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-      "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 21 Dec 2026 01:32:03 +0000"
+      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+      "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 22 Dec 2026 00:25:54 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
-      "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
-      "published": "Sat, 19 Dec 2026 16:00:11 +0000"
+      "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
+      "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
+      "published": "Mon, 21 Dec 2026 23:46:24 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-      "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-      "published": "Sat, 19 Dec 2026 15:01:03 +0000"
+      "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
+      "url": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
+      "published": "Mon, 21 Dec 2026 17:01:03 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-      "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-      "published": "Sat, 19 Dec 2026 15:00:00 +0000"
+      "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+      "url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
+      "published": "Mon, 21 Dec 2026 20:52:58 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-      "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 20 Dec 2026 19:00:00 +0000"
+      "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+      "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 23:56:36 +0000"
     }
   ]
 }
