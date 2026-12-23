@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-22",
-  "updated_at": "2026-12-22 14:43 JST",
-  "updated_at_iso": "2026-12-22T14:43:59+09:00",
-  "generated_at_unix": 1797918239,
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23 13:57 JST",
+  "updated_at_iso": "2026-12-23T13:57:36+09:00",
+  "generated_at_unix": 1798001856,
   "fastest_fee": 2,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 95715,
-  "mempool_vsize_mb": 39.85,
-  "mempool_total_fee_btc": 0.061,
-  "difficulty_change_est": -4.874,
-  "difficulty_remaining_blocks": 656,
+  "mempool_tx_count": 92825,
+  "mempool_vsize_mb": 39.95,
+  "mempool_total_fee_btc": 0.064,
+  "difficulty_change_est": -4.401,
+  "difficulty_remaining_blocks": 516,
   "difficulty_retarget_at": "2026-12-27",
-  "block_height": 981136,
+  "block_height": 981276,
   "source": "coingecko",
-  "btc_usd": 44928.0,
-  "btc_jpy": 7259310.0,
-  "btc_change_24h": -1.44,
-  "eth_usd": 1465.85,
-  "sol_usd": 56.99,
-  "usdjpy": 161.58,
+  "btc_usd": 47192.0,
+  "btc_jpy": 7629459.0,
+  "btc_change_24h": 3.54,
+  "eth_usd": 1522.62,
+  "sol_usd": 58.62,
+  "usdjpy": 161.67,
   "bullish_btc_impact": 0.0,
-  "sentiment_score": 45,
+  "sentiment_score": 58,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -89,10 +89,10 @@
   "analysis": {
     "verdict_label": "中立・様子見ムード",
     "verdict_tone": "neutral",
-    "sentiment_score": 45,
+    "sentiment_score": 58,
     "score_components": {
       "whale_impact_points": 0.0,
-      "price_momentum_points": -4.54
+      "price_momentum_points": 7.89
     },
     "bullish_btc_impact": 0.0,
     "exchange_netflow_btc": 0.0,
@@ -100,79 +100,79 @@
     "total_moved_btc": 0.0,
     "bullish_votes": 0,
     "bearish_votes": 0,
-    "price_momentum_7d": -3.99,
-    "avg_fee_7d": 2.0,
+    "price_momentum_7d": 7.88,
+    "avg_fee_7d": 1.9,
     "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
     "action_tip": "送金チャンス：手数料が 2 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
       "監視クジラ全体の総移動ボリューム: 0.0 BTC",
       "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: -4.87%"
+      "次回難易度調整の予想変動率: -4.40%"
     ],
-    "score_prev": 47,
-    "score_delta": -2
+    "score_prev": 45,
+    "score_delta": 13
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-      "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
-      "published": "Tue, 22 Dec 2026 05:28:05 +0000"
+      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+      "published": "Tue, 22 Dec 2026 22:04:29 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
-      "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 03:36:21 +0000"
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 04:07:23 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
-      "url": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
-      "published": "Tue, 22 Dec 2026 00:45:45 +0000"
+      "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
+      "url": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
+      "published": "Tue, 22 Dec 2026 22:30:34 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Top 10 Best-Performing Crypto Assets of 2026",
-      "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
-      "published": "Mon, 21 Dec 2026 19:01:03 +0000"
+      "title": "Five of the Best-Performing Crypto Stocks of 2026",
+      "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+      "published": "Tue, 22 Dec 2026 19:01:02 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
-      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
-      "published": "Tue, 22 Dec 2026 05:21:53 +0000"
+      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+      "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+      "published": "Tue, 22 Dec 2026 16:39:20 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-      "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 00:25:54 +0000"
+      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 00:55:18 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
-      "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
-      "published": "Mon, 21 Dec 2026 23:46:24 +0000"
+      "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
+      "url": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
+      "published": "Tue, 22 Dec 2026 22:30:00 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
-      "url": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
-      "published": "Mon, 21 Dec 2026 17:01:03 +0000"
+      "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
+      "url": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
+      "published": "Tue, 22 Dec 2026 17:01:03 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
-      "url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
-      "published": "Mon, 21 Dec 2026 20:52:58 +0000"
+      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+      "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+      "published": "Tue, 22 Dec 2026 16:28:39 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bangladesh banks begin restoring online services after cyberattack fears",
-      "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 21 Dec 2026 23:56:36 +0000"
+      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 22 Dec 2026 23:02:28 +0000"
     }
   ]
 }
