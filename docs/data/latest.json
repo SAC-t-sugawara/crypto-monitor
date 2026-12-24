@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-23",
-  "updated_at": "2026-12-23 13:57 JST",
-  "updated_at_iso": "2026-12-23T13:57:36+09:00",
-  "generated_at_unix": 1798001856,
-  "fastest_fee": 2,
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24 14:03 JST",
+  "updated_at_iso": "2026-12-24T14:03:33+09:00",
+  "generated_at_unix": 1798088613,
+  "fastest_fee": 1,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 92825,
-  "mempool_vsize_mb": 39.95,
-  "mempool_total_fee_btc": 0.064,
-  "difficulty_change_est": -4.401,
-  "difficulty_remaining_blocks": 516,
+  "mempool_tx_count": 83939,
+  "mempool_vsize_mb": 38.44,
+  "mempool_total_fee_btc": 0.058,
+  "difficulty_change_est": -5.58,
+  "difficulty_remaining_blocks": 398,
   "difficulty_retarget_at": "2026-12-27",
-  "block_height": 981276,
+  "block_height": 981394,
   "source": "coingecko",
-  "btc_usd": 47192.0,
-  "btc_jpy": 7629459.0,
-  "btc_change_24h": 3.54,
-  "eth_usd": 1522.62,
-  "sol_usd": 58.62,
-  "usdjpy": 161.67,
+  "btc_usd": 47153.0,
+  "btc_jpy": 7631386.0,
+  "btc_change_24h": -0.06,
+  "eth_usd": 1529.88,
+  "sol_usd": 59.06,
+  "usdjpy": 161.84,
   "bullish_btc_impact": 0.0,
-  "sentiment_score": 58,
+  "sentiment_score": 55,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -89,10 +89,10 @@
   "analysis": {
     "verdict_label": "中立・様子見ムード",
     "verdict_tone": "neutral",
-    "sentiment_score": 58,
+    "sentiment_score": 55,
     "score_components": {
       "whale_impact_points": 0.0,
-      "price_momentum_points": 7.89
+      "price_momentum_points": 5.3
     },
     "bullish_btc_impact": 0.0,
     "exchange_netflow_btc": 0.0,
@@ -100,79 +100,79 @@
     "total_moved_btc": 0.0,
     "bullish_votes": 0,
     "bearish_votes": 0,
-    "price_momentum_7d": 7.88,
+    "price_momentum_7d": 4.74,
     "avg_fee_7d": 1.9,
     "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
-    "action_tip": "送金チャンス：手数料が 2 sat/vB と割安です。ウォレット移動に最適。",
+    "action_tip": "送金チャンス：手数料が 1 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
       "監視クジラ全体の総移動ボリューム: 0.0 BTC",
       "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: -4.40%"
+      "次回難易度調整の予想変動率: -5.58%"
     ],
-    "score_prev": 45,
-    "score_delta": 13
+    "score_prev": 58,
+    "score_delta": -3
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-      "published": "Tue, 22 Dec 2026 22:04:29 +0000"
+      "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
+      "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+      "published": "Wed, 23 Dec 2026 12:56:21 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Governments take services offline as AI hackers threaten Christmas",
-      "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 04:07:23 +0000"
+      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 24 Dec 2026 04:27:05 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
-      "url": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
-      "published": "Tue, 22 Dec 2026 22:30:34 +0000"
+      "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
+      "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
+      "published": "Wed, 23 Dec 2026 23:15:20 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Five of the Best-Performing Crypto Stocks of 2026",
-      "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
-      "published": "Tue, 22 Dec 2026 19:01:02 +0000"
+      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+      "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+      "published": "Wed, 23 Dec 2026 21:01:03 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-      "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
-      "published": "Tue, 22 Dec 2026 16:39:20 +0000"
+      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+      "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
+      "published": "Wed, 23 Dec 2026 12:09:01 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-      "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 00:55:18 +0000"
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 24 Dec 2026 02:53:07 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
-      "url": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
-      "published": "Tue, 22 Dec 2026 22:30:00 +0000"
+      "title": "Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
+      "url": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
+      "published": "Wed, 23 Dec 2026 22:15:30 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
-      "url": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
-      "published": "Tue, 22 Dec 2026 17:01:03 +0000"
+      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+      "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+      "published": "Wed, 23 Dec 2026 20:01:02 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
-      "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
-      "published": "Tue, 22 Dec 2026 16:28:39 +0000"
+      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+      "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+      "published": "Wed, 23 Dec 2026 11:05:30 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
-      "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 23:02:28 +0000"
+      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 24 Dec 2026 01:28:26 +0000"
     }
   ]
 }
