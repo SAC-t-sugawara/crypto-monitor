@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-25",
-  "updated_at": "2026-12-25 13:51 JST",
-  "updated_at_iso": "2026-12-25T13:51:12+09:00",
-  "generated_at_unix": 1798174272,
-  "fastest_fee": 4,
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26 13:48 JST",
+  "updated_at_iso": "2026-12-26T13:48:18+09:00",
+  "generated_at_unix": 1798260498,
+  "fastest_fee": 1,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 90655,
-  "mempool_vsize_mb": 37.79,
-  "mempool_total_fee_btc": 0.09,
-  "difficulty_change_est": -6.431,
-  "difficulty_remaining_blocks": 279,
+  "mempool_tx_count": 85905,
+  "mempool_vsize_mb": 34.13,
+  "mempool_total_fee_btc": 0.046,
+  "difficulty_change_est": -6.754,
+  "difficulty_remaining_blocks": 151,
   "difficulty_retarget_at": "2026-12-27",
-  "block_height": 981513,
+  "block_height": 981641,
   "source": "coingecko",
-  "btc_usd": 49343.0,
-  "btc_jpy": 7986801.0,
-  "btc_change_24h": 4.66,
-  "eth_usd": 1563.98,
-  "sol_usd": 61.37,
-  "usdjpy": 161.86,
+  "btc_usd": 48923.0,
+  "btc_jpy": 7919343.0,
+  "btc_change_24h": -0.67,
+  "eth_usd": 1556.7,
+  "sol_usd": 59.73,
+  "usdjpy": 161.87,
   "bullish_btc_impact": 0.0,
-  "sentiment_score": 59,
+  "sentiment_score": 55,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -32,7 +32,7 @@
       "note": "ビットフィネックスのコールドウォレットとして知られるアドレス",
       "balance_btc": 0.0397,
       "stale": false,
-      "tx_count": 5615,
+      "tx_count": 5616,
       "last_seen": null,
       "diff_btc": 0.0,
       "signal": "flat"
@@ -44,7 +44,7 @@
       "note": "バイナンスのコールドウォレットとして知られるアドレス",
       "balance_btc": 157010.0834,
       "stale": false,
-      "tx_count": 358,
+      "tx_count": 359,
       "last_seen": null,
       "diff_btc": 0.0,
       "signal": "flat"
@@ -89,10 +89,10 @@
   "analysis": {
     "verdict_label": "中立・様子見ムード",
     "verdict_tone": "neutral",
-    "sentiment_score": 59,
+    "sentiment_score": 55,
     "score_components": {
       "whale_impact_points": 0.0,
-      "price_momentum_points": 9.26
+      "price_momentum_points": 4.8
     },
     "bullish_btc_impact": 0.0,
     "exchange_netflow_btc": 0.0,
@@ -100,31 +100,55 @@
     "total_moved_btc": 0.0,
     "bullish_votes": 0,
     "bearish_votes": 0,
-    "price_momentum_7d": 10.25,
-    "avg_fee_7d": 1.7,
+    "price_momentum_7d": 4.24,
+    "avg_fee_7d": 1.9,
     "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
-    "action_tip": "送金チャンス：手数料が 4 sat/vB と割安です。ウォレット移動に最適。",
+    "action_tip": "送金チャンス：手数料が 1 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
       "監視クジラ全体の総移動ボリューム: 0.0 BTC",
       "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: -6.43%"
+      "次回難易度調整の予想変動率: -6.75%"
     ],
-    "score_prev": 55,
-    "score_delta": 4
+    "score_prev": 59,
+    "score_delta": -4
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
-      "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
-      "published": "Thu, 24 Dec 2026 13:17:43 +0000"
+      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "published": "Sat, 26 Dec 2026 02:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "6 of the biggest crypto security questions this year",
-      "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 25 Dec 2026 01:49:00 +0000"
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 25 Dec 2026 21:50:46 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin: The Fed Stole Christmas",
+      "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+      "published": "Fri, 25 Dec 2026 14:00:05 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "The 10 Most-Hyped Crypto Projects of 2026",
+      "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+      "published": "Fri, 25 Dec 2026 18:01:02 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+      "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "published": "Fri, 25 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 25 Dec 2026 18:00:00 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -134,45 +158,21 @@
     },
     {
       "source": "Decrypt",
-      "title": "The Best AI Large Language Models of 2026",
-      "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
-      "published": "Thu, 24 Dec 2026 18:01:03 +0000"
+      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+      "published": "Fri, 25 Dec 2026 16:01:04 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-      "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
-      "published": "Thu, 24 Dec 2026 07:41:12 +0000"
+      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+      "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "published": "Fri, 25 Dec 2026 15:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 24 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
-      "url": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
-      "published": "Thu, 24 Dec 2026 17:30:07 +0000"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-      "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-      "published": "Thu, 24 Dec 2026 16:01:02 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
-      "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
-      "published": "Thu, 24 Dec 2026 06:12:18 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 24 Dec 2026 17:31:54 +0000"
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 25 Dec 2026 16:04:58 +0000"
     }
   ]
 }
