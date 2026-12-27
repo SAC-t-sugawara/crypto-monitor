@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-26",
-  "updated_at": "2026-12-26 13:48 JST",
-  "updated_at_iso": "2026-12-26T13:48:18+09:00",
-  "generated_at_unix": 1798260498,
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27 13:35 JST",
+  "updated_at_iso": "2026-12-27T13:35:54+09:00",
+  "generated_at_unix": 1798346154,
   "fastest_fee": 1,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 85905,
-  "mempool_vsize_mb": 34.13,
-  "mempool_total_fee_btc": 0.046,
-  "difficulty_change_est": -6.754,
-  "difficulty_remaining_blocks": 151,
+  "mempool_tx_count": 132732,
+  "mempool_vsize_mb": 40.06,
+  "mempool_total_fee_btc": 0.054,
+  "difficulty_change_est": -5.945,
+  "difficulty_remaining_blocks": 1,
   "difficulty_retarget_at": "2026-12-27",
-  "block_height": 981641,
+  "block_height": 981791,
   "source": "coingecko",
-  "btc_usd": 48923.0,
-  "btc_jpy": 7919343.0,
-  "btc_change_24h": -0.67,
-  "eth_usd": 1556.7,
-  "sol_usd": 59.73,
-  "usdjpy": 161.87,
+  "btc_usd": 49187.0,
+  "btc_jpy": 7964337.0,
+  "btc_change_24h": 0.46,
+  "eth_usd": 1575.77,
+  "sol_usd": 59.81,
+  "usdjpy": 161.92,
   "bullish_btc_impact": 0.0,
-  "sentiment_score": 55,
+  "sentiment_score": 56,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -89,10 +89,10 @@
   "analysis": {
     "verdict_label": "中立・様子見ムード",
     "verdict_tone": "neutral",
-    "sentiment_score": 55,
+    "sentiment_score": 56,
     "score_components": {
       "whale_impact_points": 0.0,
-      "price_momentum_points": 4.8
+      "price_momentum_points": 6.44
     },
     "bullish_btc_impact": 0.0,
     "exchange_netflow_btc": 0.0,
@@ -100,7 +100,7 @@
     "total_moved_btc": 0.0,
     "bullish_votes": 0,
     "bearish_votes": 0,
-    "price_momentum_7d": 4.24,
+    "price_momentum_7d": 5.99,
     "avg_fee_7d": 1.9,
     "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
     "action_tip": "送金チャンス：手数料が 1 sat/vB と割安です。ウォレット移動に最適。",
@@ -108,12 +108,60 @@
     "details": [
       "監視クジラ全体の総移動ボリューム: 0.0 BTC",
       "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: -6.75%"
+      "次回難易度調整の予想変動率: -5.95%"
     ],
-    "score_prev": 59,
-    "score_delta": -4
+    "score_prev": 55,
+    "score_delta": 1
   },
   "news": [
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "published": "Sat, 26 Dec 2026 17:30:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 26 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin: The Fed Stole Christmas",
+      "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+      "published": "Fri, 25 Dec 2026 14:00:05 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+      "published": "Sat, 26 Dec 2026 17:01:03 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "published": "Sat, 26 Dec 2026 12:30:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 26 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
+      "url": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
+      "published": "Thu, 24 Dec 2026 19:30:24 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Every AI Tool You Need in 2027",
+      "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+      "published": "Sat, 26 Dec 2026 15:01:03 +0000"
+    },
     {
       "source": "CoinDesk",
       "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
@@ -125,54 +173,6 @@
       "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
       "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Fri, 25 Dec 2026 21:50:46 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Bitcoin: The Fed Stole Christmas",
-      "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
-      "published": "Fri, 25 Dec 2026 14:00:05 +0000"
-    },
-    {
-      "source": "Decrypt",
-      "title": "The 10 Most-Hyped Crypto Projects of 2026",
-      "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
-      "published": "Fri, 25 Dec 2026 18:01:02 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-      "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
-      "published": "Fri, 25 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 25 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
-      "url": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
-      "published": "Thu, 24 Dec 2026 19:30:24 +0000"
-    },
-    {
-      "source": "Decrypt",
-      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-      "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-      "published": "Fri, 25 Dec 2026 16:01:04 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
-      "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
-      "published": "Fri, 25 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 25 Dec 2026 16:04:58 +0000"
     }
   ]
 }

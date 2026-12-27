@@ -1,117 +1,5 @@
 [
  {
-  "date": "2026-09-26",
-  "updated_at": "2026-09-26 09:13 JST",
-  "updated_at_iso": "2026-09-26T09:13:00+09:00",
-  "generated_at_unix": 1790381580,
-  "fastest_fee": 13,
-  "half_hour_fee": 12,
-  "hour_fee": 11,
-  "economy_fee": 6,
-  "minimum_fee": 1,
-  "mempool_tx_count": 31438,
-  "mempool_vsize_mb": 12.24,
-  "mempool_total_fee_btc": 0.051,
-  "difficulty_change_est": 1.822,
-  "difficulty_remaining_blocks": 974,
-  "difficulty_retarget_at": "2026-10-01",
-  "block_height": 928556,
-  "source": "coingecko",
-  "btc_usd": 92023.71,
-  "btc_jpy": 14024413.0,
-  "btc_change_24h": 3.32,
-  "eth_usd": 3082.79,
-  "sol_usd": 182.21,
-  "usdjpy": 152.4,
-  "bullish_btc_impact": -127.0,
-  "sentiment_score": 39,
-  "whales": [
-   {
-    "name": "Bitfinex Cold",
-    "role": "exchange",
-    "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
-    "note": "ビットフィネックスのコールドウォレットとして知られるアドレス",
-    "balance_btc": 168827.13,
-    "diff_btc": 12.17,
-    "signal": "bearish",
-    "tx_count": 415,
-    "stale": false
-   },
-   {
-    "name": "Binance Cold",
-    "role": "exchange",
-    "address": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
-    "note": "バイナンスのコールドウォレットとして知られるアドレス",
-    "balance_btc": 94199.88,
-    "diff_btc": 105.44,
-    "signal": "bearish",
-    "tx_count": 1207,
-    "stale": false
-   },
-   {
-    "name": "Binance Cold 2",
-    "role": "exchange",
-    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
-    "note": "バイナンス系のコールドウォレット",
-    "balance_btc": 41476.69,
-    "diff_btc": 121.54,
-    "signal": "bearish",
-    "tx_count": 869,
-    "stale": false
-   },
-   {
-    "name": "1Feex（休眠クジラ）",
-    "role": "holder",
-    "address": "1FeexV6bAHb8ybZjqQMjJrcCrHGW9sb6uF",
-    "note": "約8万BTCを長期保有する休眠アドレス",
-    "balance_btc": 80458.6,
-    "diff_btc": 41.34,
-    "signal": "bullish",
-    "tx_count": 11,
-    "stale": false
-   },
-   {
-    "name": "1LdRcd（古参大口）",
-    "role": "holder",
-    "address": "1LdRcdxfbSnmCYYNdeYpUnztiYzVfBEQeC",
-    "note": "古参の大口保有アドレス",
-    "balance_btc": 25261.42,
-    "diff_btc": 70.81,
-    "signal": "bullish",
-    "tx_count": 40,
-    "stale": false
-   }
-  ],
-  "analysis": {
-   "verdict_label": "中立・様子見ムード",
-   "verdict_tone": "neutral",
-   "sentiment_score": 39,
-   "score_components": {
-    "whale_impact_points": -15.19,
-    "price_momentum_points": 4.05
-   },
-   "bullish_btc_impact": -127.0,
-   "exchange_netflow_btc": 239.15,
-   "holder_netflow_btc": 112.15,
-   "total_moved_btc": 351.3,
-   "bullish_votes": 2,
-   "bearish_votes": 3,
-   "price_momentum_7d": 3.52,
-   "avg_fee_7d": 18.2,
-   "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
-   "action_tip": "送金チャンス：手数料が 13 sat/vB と割安です。ウォレット移動に最適。",
-   "action_tip_tone": "good",
-   "score_prev": 58,
-   "score_delta": -19,
-   "details": [
-    "監視クジラ全体の総移動ボリューム: 351.3 BTC",
-    "取引所ネットフロー: +239.2 BTC（プラス＝流入＝売り圧力）",
-    "次回難易度調整の予想変動率: +1.82%"
-   ]
-  },
-  "news": []
- },
- {
   "date": "2026-09-27",
   "updated_at": "2026-09-27 09:40 JST",
   "updated_at_iso": "2026-09-27T09:40:00+09:00",
@@ -11720,6 +11608,184 @@
     "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
     "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 25 Dec 2026 16:04:58 +0000"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27 13:35 JST",
+  "updated_at_iso": "2026-12-27T13:35:54+09:00",
+  "generated_at_unix": 1798346154,
+  "fastest_fee": 1,
+  "half_hour_fee": 1,
+  "hour_fee": 1,
+  "economy_fee": 1,
+  "minimum_fee": 1,
+  "mempool_tx_count": 132732,
+  "mempool_vsize_mb": 40.06,
+  "mempool_total_fee_btc": 0.054,
+  "difficulty_change_est": -5.945,
+  "difficulty_remaining_blocks": 1,
+  "difficulty_retarget_at": "2026-12-27",
+  "block_height": 981791,
+  "source": "coingecko",
+  "btc_usd": 49187.0,
+  "btc_jpy": 7964337.0,
+  "btc_change_24h": 0.46,
+  "eth_usd": 1575.77,
+  "sol_usd": 59.81,
+  "usdjpy": 161.92,
+  "bullish_btc_impact": 0.0,
+  "sentiment_score": 56,
+  "whales": [
+   {
+    "name": "Bitfinex Cold",
+    "role": "exchange",
+    "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+    "note": "ビットフィネックスのコールドウォレットとして知られるアドレス",
+    "balance_btc": 0.0397,
+    "stale": false,
+    "tx_count": 5616,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "Binance Cold",
+    "role": "exchange",
+    "address": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
+    "note": "バイナンスのコールドウォレットとして知られるアドレス",
+    "balance_btc": 157010.0834,
+    "stale": false,
+    "tx_count": 359,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "Binance Cold 2",
+    "role": "exchange",
+    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
+    "note": "バイナンス系のコールドウォレット",
+    "balance_btc": 0.0,
+    "stale": false,
+    "tx_count": 738,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "1Feex（休眠クジラ）",
+    "role": "holder",
+    "address": "1FeexV6bAHb8ybZjqQMjJrcCrHGW9sb6uF",
+    "note": "約8万BTCを長期保有する休眠アドレス",
+    "balance_btc": 79957.2687,
+    "stale": false,
+    "tx_count": 699,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "1LdRcd（古参大口）",
+    "role": "holder",
+    "address": "1LdRcdxfbSnmCYYNdeYpUnztiYzVfBEQeC",
+    "note": "古参の大口保有アドレス",
+    "balance_btc": 53880.0667,
+    "stale": false,
+    "tx_count": 270,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   }
+  ],
+  "analysis": {
+   "verdict_label": "中立・様子見ムード",
+   "verdict_tone": "neutral",
+   "sentiment_score": 56,
+   "score_components": {
+    "whale_impact_points": 0.0,
+    "price_momentum_points": 6.44
+   },
+   "bullish_btc_impact": 0.0,
+   "exchange_netflow_btc": 0.0,
+   "holder_netflow_btc": 0.0,
+   "total_moved_btc": 0.0,
+   "bullish_votes": 0,
+   "bearish_votes": 0,
+   "price_momentum_7d": 5.99,
+   "avg_fee_7d": 1.9,
+   "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
+   "action_tip": "送金チャンス：手数料が 1 sat/vB と割安です。ウォレット移動に最適。",
+   "action_tip_tone": "good",
+   "details": [
+    "監視クジラ全体の総移動ボリューム: 0.0 BTC",
+    "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
+    "次回難易度調整の予想変動率: -5.95%"
+   ],
+   "score_prev": 55,
+   "score_delta": 1
+  },
+  "news": [
+   {
+    "source": "CoinDesk",
+    "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+    "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+    "published": "Sat, 26 Dec 2026 17:30:00 +0000"
+   },
+   {
+    "source": "Cointelegraph",
+    "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+    "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Sat, 26 Dec 2026 18:00:00 +0000"
+   },
+   {
+    "source": "Bitcoin Magazine",
+    "title": "Bitcoin: The Fed Stole Christmas",
+    "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+    "published": "Fri, 25 Dec 2026 14:00:05 +0000"
+   },
+   {
+    "source": "Decrypt",
+    "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+    "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+    "published": "Sat, 26 Dec 2026 17:01:03 +0000"
+   },
+   {
+    "source": "CoinDesk",
+    "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+    "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+    "published": "Sat, 26 Dec 2026 12:30:00 +0000"
+   },
+   {
+    "source": "Cointelegraph",
+    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+    "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Sat, 26 Dec 2026 12:00:00 +0000"
+   },
+   {
+    "source": "Bitcoin Magazine",
+    "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
+    "url": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
+    "published": "Thu, 24 Dec 2026 19:30:24 +0000"
+   },
+   {
+    "source": "Decrypt",
+    "title": "Every AI Tool You Need in 2027",
+    "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+    "published": "Sat, 26 Dec 2026 15:01:03 +0000"
+   },
+   {
+    "source": "CoinDesk",
+    "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+    "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+    "published": "Sat, 26 Dec 2026 02:00:00 +0000"
+   },
+   {
+    "source": "Cointelegraph",
+    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 25 Dec 2026 21:50:46 +0000"
    }
   ]
  }
