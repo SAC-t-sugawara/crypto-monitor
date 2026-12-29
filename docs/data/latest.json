@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-28",
-  "updated_at": "2026-12-28 13:58 JST",
-  "updated_at_iso": "2026-12-28T13:58:29+09:00",
-  "generated_at_unix": 1798433909,
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29 15:05 JST",
+  "updated_at_iso": "2026-12-29T15:05:14+09:00",
+  "generated_at_unix": 1798524314,
   "fastest_fee": 1,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 138407,
-  "mempool_vsize_mb": 40.61,
-  "mempool_total_fee_btc": 0.052,
-  "difficulty_change_est": 1.168,
-  "difficulty_remaining_blocks": 1865,
-  "difficulty_retarget_at": "2027-01-10",
-  "block_height": 981943,
+  "mempool_tx_count": 180093,
+  "mempool_vsize_mb": 45.89,
+  "mempool_total_fee_btc": 0.064,
+  "difficulty_change_est": 9.38,
+  "difficulty_remaining_blocks": 1693,
+  "difficulty_retarget_at": "2027-01-09",
+  "block_height": 982115,
   "source": "coingecko",
-  "btc_usd": 48321.0,
-  "btc_jpy": 7837734.0,
-  "btc_change_24h": -1.73,
-  "eth_usd": 1556.74,
-  "sol_usd": 59.19,
-  "usdjpy": 162.2,
+  "btc_usd": 49006.0,
+  "btc_jpy": 7975421.0,
+  "btc_change_24h": 1.27,
+  "eth_usd": 1576.4,
+  "sol_usd": 60.12,
+  "usdjpy": 162.74,
   "bullish_btc_impact": 0.0,
-  "sentiment_score": 57,
+  "sentiment_score": 59,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -89,10 +89,10 @@
   "analysis": {
     "verdict_label": "中立・様子見ムード",
     "verdict_tone": "neutral",
-    "sentiment_score": 57,
+    "sentiment_score": 59,
     "score_components": {
       "whale_impact_points": 0.0,
-      "price_momentum_points": 6.57
+      "price_momentum_points": 8.64
     },
     "bullish_btc_impact": 0.0,
     "exchange_netflow_btc": 0.0,
@@ -100,7 +100,7 @@
     "total_moved_btc": 0.0,
     "bullish_votes": 0,
     "bearish_votes": 0,
-    "price_momentum_7d": 6.15,
+    "price_momentum_7d": 9.08,
     "avg_fee_7d": 1.7,
     "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
     "action_tip": "送金チャンス：手数料が 1 sat/vB と割安です。ウォレット移動に最適。",
@@ -108,71 +108,71 @@
     "details": [
       "監視クジラ全体の総移動ボリューム: 0.0 BTC",
       "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: +1.17%"
+      "次回難易度調整の予想変動率: +9.38%"
     ],
-    "score_prev": 56,
-    "score_delta": 1
+    "score_prev": 57,
+    "score_delta": 2
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
-      "published": "Mon, 28 Dec 2026 04:04:25 +0000"
+      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+      "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+      "published": "Tue, 29 Dec 2026 05:10:02 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-      "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 28 Dec 2026 04:50:19 +0000"
+      "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+      "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 29 Dec 2026 04:57:30 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Bitcoin: The Fed Stole Christmas",
-      "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
-      "published": "Fri, 25 Dec 2026 14:00:05 +0000"
+      "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
+      "url": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
+      "published": "Mon, 28 Dec 2026 17:36:00 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "The Year in Gaming 2026: AI Changes the Game",
-      "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
-      "published": "Sun, 27 Dec 2026 18:01:03 +0000"
+      "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+      "url": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+      "published": "Mon, 28 Dec 2026 22:12:01 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "How to talk to journalists: State of Crypto",
-      "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
-      "published": "Sun, 27 Dec 2026 19:30:00 +0000"
+      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+      "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+      "published": "Tue, 29 Dec 2026 04:52:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-      "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 28 Dec 2026 03:28:24 +0000"
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 29 Dec 2026 00:20:45 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
-      "url": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
-      "published": "Thu, 24 Dec 2026 19:30:24 +0000"
+      "title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
+      "url": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
+      "published": "Mon, 28 Dec 2026 17:30:23 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-      "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
-      "published": "Sun, 27 Dec 2026 15:01:03 +0000"
+      "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+      "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+      "published": "Mon, 28 Dec 2026 20:29:52 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-      "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-      "published": "Sat, 26 Dec 2026 17:30:00 +0000"
+      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+      "published": "Mon, 28 Dec 2026 20:34:24 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-      "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 28 Dec 2026 01:41:23 +0000"
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 21:59:07 +0000"
     }
   ]
 }
