@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-30 14:10 JST",
-  "updated_at_iso": "2026-12-30T14:10:37+09:00",
-  "generated_at_unix": 1798607437,
-  "fastest_fee": 1,
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31 14:13 JST",
+  "updated_at_iso": "2026-12-31T14:13:54+09:00",
+  "generated_at_unix": 1798694034,
+  "fastest_fee": 3,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 176098,
-  "mempool_vsize_mb": 51.93,
-  "mempool_total_fee_btc": 0.079,
-  "difficulty_change_est": 9.748,
-  "difficulty_remaining_blocks": 1545,
+  "mempool_tx_count": 181173,
+  "mempool_vsize_mb": 48.49,
+  "mempool_total_fee_btc": 0.097,
+  "difficulty_change_est": 5.983,
+  "difficulty_remaining_blocks": 1406,
   "difficulty_retarget_at": "2027-01-09",
-  "block_height": 982263,
+  "block_height": 982402,
   "source": "coingecko",
-  "btc_usd": 48253.0,
-  "btc_jpy": 7834521.0,
-  "btc_change_24h": -1.77,
-  "eth_usd": 1553.71,
-  "sol_usd": 59.45,
-  "usdjpy": 162.36,
+  "btc_usd": 51292.0,
+  "btc_jpy": 8330714.0,
+  "btc_change_24h": 6.08,
+  "eth_usd": 1646.39,
+  "sol_usd": 61.26,
+  "usdjpy": 162.42,
   "bullish_btc_impact": 0.0,
-  "sentiment_score": 53,
+  "sentiment_score": 58,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -89,10 +89,10 @@
   "analysis": {
     "verdict_label": "中立・様子見ムード",
     "verdict_tone": "neutral",
-    "sentiment_score": 53,
+    "sentiment_score": 58,
     "score_components": {
       "whale_impact_points": 0.0,
-      "price_momentum_points": 2.65
+      "price_momentum_points": 8.46
     },
     "bullish_btc_impact": 0.0,
     "exchange_netflow_btc": 0.0,
@@ -100,79 +100,79 @@
     "total_moved_btc": 0.0,
     "bullish_votes": 0,
     "bearish_votes": 0,
-    "price_momentum_7d": 2.25,
-    "avg_fee_7d": 1.6,
+    "price_momentum_7d": 8.78,
+    "avg_fee_7d": 1.4,
     "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
-    "action_tip": "送金チャンス：手数料が 1 sat/vB と割安です。ウォレット移動に最適。",
+    "action_tip": "送金チャンス：手数料が 3 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
       "監視クジラ全体の総移動ボリューム: 0.0 BTC",
       "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: +9.75%"
+      "次回難易度調整の予想変動率: +5.98%"
     ],
-    "score_prev": 59,
-    "score_delta": -6
+    "score_prev": 53,
+    "score_delta": 5
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-      "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-      "published": "Wed, 30 Dec 2026 05:04:37 +0000"
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+      "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+      "published": "Thu, 31 Dec 2026 04:39:51 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-      "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 30 Dec 2026 03:58:16 +0000"
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 31 Dec 2026 02:14:05 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
-      "url": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax",
-      "published": "Tue, 29 Dec 2026 19:50:17 +0000"
+      "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+      "published": "Wed, 30 Dec 2026 22:36:25 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-      "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-      "published": "Tue, 29 Dec 2026 21:36:03 +0000"
+      "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+      "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+      "published": "Wed, 30 Dec 2026 20:56:52 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-      "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
-      "published": "Wed, 30 Dec 2026 04:50:01 +0000"
+      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+      "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+      "published": "Wed, 30 Dec 2026 21:43:03 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-      "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 30 Dec 2026 01:54:18 +0000"
+      "title": "NSA names cryptographic algorithms at risk from AI advances",
+      "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 23:26:58 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks",
-      "url": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
-      "published": "Tue, 29 Dec 2026 19:43:55 +0000"
+      "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+      "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+      "published": "Wed, 30 Dec 2026 22:34:33 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
-      "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
-      "published": "Tue, 29 Dec 2026 20:34:57 +0000"
+      "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
+      "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+      "published": "Wed, 30 Dec 2026 18:46:04 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
-      "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
-      "published": "Tue, 29 Dec 2026 19:11:41 +0000"
+      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+      "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+      "published": "Wed, 30 Dec 2026 19:32:04 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "21Shares to shutter 9 US crypto ETFs in January",
-      "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 23:02:40 +0000"
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 22:19:54 +0000"
     }
   ]
 }
