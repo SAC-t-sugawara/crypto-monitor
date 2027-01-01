@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31 14:13 JST",
-  "updated_at_iso": "2026-12-31T14:13:54+09:00",
-  "generated_at_unix": 1798694034,
-  "fastest_fee": 3,
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01 14:38 JST",
+  "updated_at_iso": "2027-01-01T14:38:00+09:00",
+  "generated_at_unix": 1798781880,
+  "fastest_fee": 1,
   "half_hour_fee": 1,
   "hour_fee": 1,
   "economy_fee": 1,
   "minimum_fee": 1,
-  "mempool_tx_count": 181173,
-  "mempool_vsize_mb": 48.49,
-  "mempool_total_fee_btc": 0.097,
-  "difficulty_change_est": 5.983,
-  "difficulty_remaining_blocks": 1406,
+  "mempool_tx_count": 179915,
+  "mempool_vsize_mb": 46.84,
+  "mempool_total_fee_btc": 0.068,
+  "difficulty_change_est": 9.279,
+  "difficulty_remaining_blocks": 1227,
   "difficulty_retarget_at": "2027-01-09",
-  "block_height": 982402,
+  "block_height": 982581,
   "source": "coingecko",
-  "btc_usd": 51292.0,
-  "btc_jpy": 8330714.0,
-  "btc_change_24h": 6.08,
-  "eth_usd": 1646.39,
-  "sol_usd": 61.26,
-  "usdjpy": 162.42,
+  "btc_usd": 49113.0,
+  "btc_jpy": 7998999.0,
+  "btc_change_24h": -4.16,
+  "eth_usd": 1591.94,
+  "sol_usd": 59.83,
+  "usdjpy": 162.87,
   "bullish_btc_impact": 0.0,
-  "sentiment_score": 58,
+  "sentiment_score": 49,
   "whales": [
     {
       "name": "Bitfinex Cold",
@@ -89,10 +89,10 @@
   "analysis": {
     "verdict_label": "中立・様子見ムード",
     "verdict_tone": "neutral",
-    "sentiment_score": 58,
+    "sentiment_score": 49,
     "score_components": {
       "whale_impact_points": 0.0,
-      "price_momentum_points": 8.46
+      "price_momentum_points": -0.56
     },
     "bullish_btc_impact": 0.0,
     "exchange_netflow_btc": 0.0,
@@ -100,31 +100,31 @@
     "total_moved_btc": 0.0,
     "bullish_votes": 0,
     "bearish_votes": 0,
-    "price_momentum_7d": 8.78,
-    "avg_fee_7d": 1.4,
+    "price_momentum_7d": -0.47,
+    "avg_fee_7d": 1.7,
     "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
-    "action_tip": "送金チャンス：手数料が 3 sat/vB と割安です。ウォレット移動に最適。",
+    "action_tip": "送金チャンス：手数料が 1 sat/vB と割安です。ウォレット移動に最適。",
     "action_tip_tone": "good",
     "details": [
       "監視クジラ全体の総移動ボリューム: 0.0 BTC",
       "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
-      "次回難易度調整の予想変動率: +5.98%"
+      "次回難易度調整の予想変動率: +9.28%"
     ],
-    "score_prev": 53,
-    "score_delta": 5
+    "score_prev": 58,
+    "score_delta": -9
   },
   "news": [
     {
       "source": "CoinDesk",
-      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
-      "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
-      "published": "Thu, 31 Dec 2026 04:39:51 +0000"
+      "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+      "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+      "published": "Thu, 31 Dec 2026 16:02:46 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-      "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 31 Dec 2026 02:14:05 +0000"
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 31 Dec 2026 18:00:00 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -134,21 +134,21 @@
     },
     {
       "source": "Decrypt",
-      "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
-      "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
-      "published": "Wed, 30 Dec 2026 20:56:52 +0000"
+      "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+      "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+      "published": "Thu, 31 Dec 2026 18:01:03 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-      "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
-      "published": "Wed, 30 Dec 2026 21:43:03 +0000"
+      "title": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing",
+      "published": "Thu, 31 Dec 2026 16:02:11 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "NSA names cryptographic algorithms at risk from AI advances",
-      "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 30 Dec 2026 23:26:58 +0000"
+      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 31 Dec 2026 17:32:01 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -158,21 +158,21 @@
     },
     {
       "source": "Decrypt",
-      "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
-      "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
-      "published": "Wed, 30 Dec 2026 18:46:04 +0000"
+      "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+      "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+      "published": "Thu, 31 Dec 2026 16:01:03 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
-      "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
-      "published": "Wed, 30 Dec 2026 19:32:04 +0000"
+      "title": "Crypto's center of gravity moves to New York",
+      "url": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
+      "published": "Thu, 31 Dec 2026 15:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 30 Dec 2026 22:19:54 +0000"
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 31 Dec 2026 16:59:29 +0000"
     }
   ]
 }
