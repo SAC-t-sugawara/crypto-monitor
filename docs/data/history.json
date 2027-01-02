@@ -1,117 +1,5 @@
 [
  {
-  "date": "2026-10-02",
-  "updated_at": "2026-10-02 09:14 JST",
-  "updated_at_iso": "2026-10-02T09:14:00+09:00",
-  "generated_at_unix": 1790900040,
-  "fastest_fee": 1,
-  "half_hour_fee": 1,
-  "hour_fee": 1,
-  "economy_fee": 1,
-  "minimum_fee": 1,
-  "mempool_tx_count": 23778,
-  "mempool_vsize_mb": 8.96,
-  "mempool_total_fee_btc": 0.038,
-  "difficulty_change_est": 4.95,
-  "difficulty_remaining_blocks": 376,
-  "difficulty_retarget_at": "2026-10-09",
-  "block_height": 929420,
-  "source": "coingecko",
-  "btc_usd": 93797.84,
-  "btc_jpy": 14294790.0,
-  "btc_change_24h": -2.55,
-  "eth_usd": 3142.23,
-  "sol_usd": 185.72,
-  "usdjpy": 152.4,
-  "bullish_btc_impact": 91.07,
-  "sentiment_score": 62,
-  "whales": [
-   {
-    "name": "Bitfinex Cold",
-    "role": "exchange",
-    "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
-    "note": "ビットフィネックスのコールドウォレットとして知られるアドレス",
-    "balance_btc": 168815.73,
-    "diff_btc": 34.58,
-    "signal": "bearish",
-    "tx_count": 414,
-    "stale": false
-   },
-   {
-    "name": "Binance Cold",
-    "role": "exchange",
-    "address": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
-    "note": "バイナンスのコールドウォレットとして知られるアドレス",
-    "balance_btc": 94218.74,
-    "diff_btc": 50.25,
-    "signal": "bearish",
-    "tx_count": 1206,
-    "stale": false
-   },
-   {
-    "name": "Binance Cold 2",
-    "role": "exchange",
-    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
-    "note": "バイナンス系のコールドウォレット",
-    "balance_btc": 41467.56,
-    "diff_btc": -62.56,
-    "signal": "bullish",
-    "tx_count": 868,
-    "stale": false
-   },
-   {
-    "name": "1Feex（休眠クジラ）",
-    "role": "holder",
-    "address": "1FeexV6bAHb8ybZjqQMjJrcCrHGW9sb6uF",
-    "note": "約8万BTCを長期保有する休眠アドレス",
-    "balance_btc": 80414.45,
-    "diff_btc": 69.59,
-    "signal": "bullish",
-    "tx_count": 10,
-    "stale": false
-   },
-   {
-    "name": "1LdRcd（古参大口）",
-    "role": "holder",
-    "address": "1LdRcdxfbSnmCYYNdeYpUnztiYzVfBEQeC",
-    "note": "古参の大口保有アドレス",
-    "balance_btc": 25254.83,
-    "diff_btc": 43.75,
-    "signal": "bullish",
-    "tx_count": 39,
-    "stale": false
-   }
-  ],
-  "analysis": {
-   "verdict_label": "中立・様子見ムード",
-   "verdict_tone": "neutral",
-   "sentiment_score": 62,
-   "score_components": {
-    "whale_impact_points": 11.19,
-    "price_momentum_points": 0.52
-   },
-   "bullish_btc_impact": 91.07,
-   "exchange_netflow_btc": 22.27,
-   "holder_netflow_btc": 113.34,
-   "total_moved_btc": 260.73,
-   "bullish_votes": 3,
-   "bearish_votes": 2,
-   "price_momentum_7d": 0.44,
-   "avg_fee_7d": 11.4,
-   "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
-   "action_tip": "送金チャンス：手数料が 1 sat/vB と割安です。ウォレット移動に最適。",
-   "action_tip_tone": "good",
-   "score_prev": 25,
-   "score_delta": 37,
-   "details": [
-    "監視クジラ全体の総移動ボリューム: 260.7 BTC",
-    "取引所ネットフロー: +22.3 BTC（プラス＝流入＝売り圧力）",
-    "次回難易度調整の予想変動率: +4.95%"
-   ]
-  },
-  "news": []
- },
- {
   "date": "2026-10-03",
   "updated_at": "2026-10-03 09:25 JST",
   "updated_at_iso": "2026-10-03T09:25:00+09:00",
@@ -12116,6 +12004,184 @@
     "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
     "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 31 Dec 2026 16:59:29 +0000"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02 14:00 JST",
+  "updated_at_iso": "2027-01-02T14:00:24+09:00",
+  "generated_at_unix": 1798866024,
+  "fastest_fee": 2,
+  "half_hour_fee": 1,
+  "hour_fee": 1,
+  "economy_fee": 1,
+  "minimum_fee": 1,
+  "mempool_tx_count": 184518,
+  "mempool_vsize_mb": 48.07,
+  "mempool_total_fee_btc": 0.08,
+  "difficulty_change_est": 6.933,
+  "difficulty_remaining_blocks": 1094,
+  "difficulty_retarget_at": "2027-01-09",
+  "block_height": 982714,
+  "source": "coingecko",
+  "btc_usd": 47010.0,
+  "btc_jpy": 7656695.0,
+  "btc_change_24h": -4.25,
+  "eth_usd": 1534.7,
+  "sol_usd": 57.73,
+  "usdjpy": 162.87,
+  "bullish_btc_impact": 0.0,
+  "sentiment_score": 46,
+  "whales": [
+   {
+    "name": "Bitfinex Cold",
+    "role": "exchange",
+    "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+    "note": "ビットフィネックスのコールドウォレットとして知られるアドレス",
+    "balance_btc": 0.0397,
+    "stale": false,
+    "tx_count": 5616,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "Binance Cold",
+    "role": "exchange",
+    "address": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
+    "note": "バイナンスのコールドウォレットとして知られるアドレス",
+    "balance_btc": 157010.0834,
+    "stale": false,
+    "tx_count": 359,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "Binance Cold 2",
+    "role": "exchange",
+    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
+    "note": "バイナンス系のコールドウォレット",
+    "balance_btc": 0.0,
+    "stale": false,
+    "tx_count": 738,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "1Feex（休眠クジラ）",
+    "role": "holder",
+    "address": "1FeexV6bAHb8ybZjqQMjJrcCrHGW9sb6uF",
+    "note": "約8万BTCを長期保有する休眠アドレス",
+    "balance_btc": 79957.2687,
+    "stale": false,
+    "tx_count": 699,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   },
+   {
+    "name": "1LdRcd（古参大口）",
+    "role": "holder",
+    "address": "1LdRcdxfbSnmCYYNdeYpUnztiYzVfBEQeC",
+    "note": "古参の大口保有アドレス",
+    "balance_btc": 53880.0667,
+    "stale": false,
+    "tx_count": 270,
+    "last_seen": null,
+    "diff_btc": 0.0,
+    "signal": "flat"
+   }
+  ],
+  "analysis": {
+   "verdict_label": "中立・様子見ムード",
+   "verdict_tone": "neutral",
+   "sentiment_score": 46,
+   "score_components": {
+    "whale_impact_points": 0.0,
+    "price_momentum_points": -4.47
+   },
+   "bullish_btc_impact": 0.0,
+   "exchange_netflow_btc": 0.0,
+   "holder_netflow_btc": 0.0,
+   "total_moved_btc": 0.0,
+   "bullish_votes": 0,
+   "bearish_votes": 0,
+   "price_momentum_7d": -3.91,
+   "avg_fee_7d": 1.3,
+   "headline": "大口クジラに極端な売買の動きはなく、次の材料待ちの静観状態です。",
+   "action_tip": "送金チャンス：手数料が 2 sat/vB と割安です。ウォレット移動に最適。",
+   "action_tip_tone": "good",
+   "details": [
+    "監視クジラ全体の総移動ボリューム: 0.0 BTC",
+    "取引所ネットフロー: +0.0 BTC（プラス＝流入＝売り圧力）",
+    "次回難易度調整の予想変動率: +6.93%"
+   ],
+   "score_prev": 49,
+   "score_delta": -3
+  },
+  "news": [
+   {
+    "source": "CoinDesk",
+    "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+    "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+    "published": "Sat, 02 Jan 2027 02:25:08 +0000"
+   },
+   {
+    "source": "Cointelegraph",
+    "title": "Where crypto’s biggest predictions went wrong in 2026",
+    "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 01 Jan 2027 17:13:39 +0000"
+   },
+   {
+    "source": "Bitcoin Magazine",
+    "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+    "published": "Sat, 02 Jan 2027 01:56:51 +0000"
+   },
+   {
+    "source": "Decrypt",
+    "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+    "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+    "published": "Fri, 01 Jan 2027 18:01:03 +0000"
+   },
+   {
+    "source": "CoinDesk",
+    "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+    "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+    "published": "Fri, 01 Jan 2027 16:13:16 +0000"
+   },
+   {
+    "source": "Cointelegraph",
+    "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+    "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 01 Jan 2027 16:14:13 +0000"
+   },
+   {
+    "source": "Bitcoin Magazine",
+    "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+    "published": "Wed, 30 Dec 2026 22:36:25 +0000"
+   },
+   {
+    "source": "Decrypt",
+    "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+    "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+    "published": "Fri, 01 Jan 2027 16:01:04 +0000"
+   },
+   {
+    "source": "CoinDesk",
+    "title": "10 outrageous forecasts for 2027",
+    "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+    "published": "Fri, 01 Jan 2027 15:46:53 +0000"
+   },
+   {
+    "source": "Cointelegraph",
+    "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+    "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 01 Jan 2027 13:33:03 +0000"
    }
   ]
  }
